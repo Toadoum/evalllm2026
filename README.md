@@ -1,7 +1,7 @@
 # EvalLLM 2026 RAG Challenge — CRIL submission
 
 **Team:** CRIL · CRIL-CNRS (UMR 8188), Université d'Artois
-**Author:** Sakayo Toadoum Sari ([sakayo.toadoumsari@univ-artois.fr](mailto:sakayo.toadoumsari@univ-artois.fr))
+**Author:** Sakayo Toadoum Sari ([sakayo@cril.fr](mailto:sakayo@cril.fr))
 **Tasks:** Task 1 (RAG) + Task 2 (sentence-level source attribution)
 **Hardware:** single Apple Silicon MacBook Pro (M5, 32 GB unified memory)
 **License:** Apache 2.0
@@ -307,7 +307,7 @@ If you use this code, please cite our EvalLLM 2026 workshop paper (forthcoming, 
 ```bibtex
 @inproceedings{toadoumsari2026evalllm,
   title  = {{Frugal, Open-Source RAG for French Defense-Domain QA on a Single Laptop}},
-  author = {Toadoum Sari, Sakayo and others},
+  author = {Sakayo Toadoum Sari},
   booktitle = {Proceedings of the EvalLLM 2026 Workshop},
   year   = {2026},
   url    = {https://evalllm2026.sciencesconf.org/}
@@ -329,6 +329,6 @@ This repository is published in the spirit of the EvalLLM 2026 open-source bonus
 
 ## Acknowledgments
 
-* CRIL-CNRS (UMR 8188), Université d'Artois — supervisors Lakhdar Saïs, Saïd Jabbour, Fabien Delorme, Nelly Robin.
+* CRIL-CNRS (UMR 8188), Université d'Artois — supervisors Lakhdar Saïs, Saïd Jabbour, Fabien Delorme.
 * The EvalLLM 2026 organizers (Vincent Claveau et al.) for designing a challenge that genuinely rewards reproducibility and frugality.
 * The open-weights ML community: Mistral AI, BAAI, Moritz Laurer, the bm25s and FAISS teams.
