@@ -1,0 +1,44 @@
+# =============================================================================
+# EvalLLM 2026 RAG Challenge — CRIL submission requirements
+# =============================================================================
+# Tested combination as of May 2026 (test phase).
+# For exact pinned versions, freeze your venv after install:
+#     pip freeze > requirements-locked.txt
+# =============================================================================
+
+# --- Core ML / inference -----------------------------------------------------
+torch>=2.4.0,<3.0          # MPS backend stable from 2.x
+transformers>=4.45.0,<5.0  # Mistral-7B-Instruct-v0.3, mDeBERTa-XNLI support
+accelerate>=0.34.0
+sentence-transformers>=3.0,<4.0  # Note: 3.0+ removed `max_length` from encode()
+
+# --- Retrieval ---------------------------------------------------------------
+bm25s>=0.2.0               # Fast BM25 with French stemmer support
+PyStemmer>=2.2.0           # Required by bm25s for non-English stemming
+faiss-cpu>=1.7.4           # IndexFlatIP is exact and fast at this corpus scale
+numpy>=1.26.0,<2.0
+
+# --- Document processing -----------------------------------------------------
+pymupdf>=1.24.0            # PDF parsing (fast, robust on French defense PDFs)
+
+# --- NLP utilities -----------------------------------------------------------
+spacy>=3.7.0               # Optional, for sentence segmentation diagnostics
+# fr_core_news_sm — install separately if needed:
+# python -m spacy download fr_core_news_sm
+
+# --- Configuration / CLI -----------------------------------------------------
+pyyaml>=6.0
+tqdm>=4.66.0
+
+# --- Logging / metrics (development) -----------------------------------------
+# Optional — only needed if you re-run carbon estimation locally
+# without using calculator.green-algorithms.org
+
+# =============================================================================
+# Notes on Apple Silicon (macOS):
+#   - faiss-cpu is sufficient (no faiss-gpu needed)
+#   - bitsandbytes is NOT used (incompatible with MPS); we run Mistral-7B in
+#     fp16 directly
+#   - PYTORCH_ENABLE_MPS_FALLBACK=1 should be set to handle ops not yet
+#     implemented in MPS
+# =============================================================================

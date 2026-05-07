@@ -1,0 +1,88 @@
+# =============================================================================
+# .gitignore — EvalLLM 2026 RAG Challenge / CRIL submission
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Python
+# -----------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+.eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# -----------------------------------------------------------------------------
+# Editors / OS
+# -----------------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+
+# -----------------------------------------------------------------------------
+# Project data — DO NOT COMMIT
+# Organizer-distributed materials (corpus, test queries, Task 2 inputs) are
+# private and must not be redistributed.
+# -----------------------------------------------------------------------------
+data/corpus/
+data/corpus/**
+data/index/
+data/cache/
+data/task2_inputs/
+data/queries.json
+data/queries_*.json
+data/20260430_task1_test_query.json
+data/outputs/CRIL_tache1_run1.jsonl
+data/outputs/CRIL_tache1_run1.json
+data/outputs/task2/
+data/outputs/*.zip
+logs/
+*.log
+
+# Keep results/ checked in (it contains our small JSON outputs that ARE safe to share)
+!results/
+!results/**
+
+# -----------------------------------------------------------------------------
+# Models / large checkpoints (downloaded from HuggingFace)
+# -----------------------------------------------------------------------------
+*.bin
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.ckpt
+.huggingface/
+~/.cache/huggingface/
+
+# -----------------------------------------------------------------------------
+# FAISS / index artifacts
+# -----------------------------------------------------------------------------
+*.faiss
+*.index
+*.npy
+embeddings*.npy
+
+# -----------------------------------------------------------------------------
+# Misc
+# -----------------------------------------------------------------------------
+*.bak
+*.tmp
+*.tmp.*
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+*.profile

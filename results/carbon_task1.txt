@@ -1,0 +1,40 @@
+========================================================================
+EvalLLM 2026 — Carbon Footprint Report
+========================================================================
+
+[HARDWARE]
+  Platform     : personal computer (Apple Silicon MacBook Pro)
+  CPU          : Apple M5 (10-core)
+  GPU          : Apple M5 GPU  ×1
+  Memory       : 32 GB
+  TDP (est.)   : 30 W (SoC, under load)
+  Location     : France
+  PUE          : 1.0
+
+[DURATIONS — wall clock]
+  Indexing                 :      701.0 s (11.68 min)
+  Task 1 retrieval (sum)   :      495.1 s (8.25 min)
+  Task 1 generation (sum)  :    58220.0 s (970.33 min)
+  Task 2 attribution       :        0.0 s (0.00 min)
+  ------------------------------------------------------------
+  TOTAL                    :    59416.1 s (16.5045 h)
+
+[ENERGY — rough estimate at TDP × duration]
+  Indexing  :     5.84 Wh  (0.00584 kWh)
+  Inference :   489.29 Wh  (0.48929 kWh)
+  TOTAL     :   495.13 Wh  (0.49513 kWh)
+
+[FRUGALITY — per-query costs]
+  Inference per query : 98.7 s  →  0.82 Wh
+
+[HOW TO USE green-algorithms.org]
+  1. Go to http://calculator.green-algorithms.org/
+  2. Run two calculations (one for indexing, one for inference):
+     - Runtime hours  : 0.1947 (indexing)  /  16.3098 (inference)
+     - CPU/GPU        : 'Other' → TDP = 30 W × 1
+     - Memory         : 32 GB
+     - Platform       : 'Personal computer' (PUE = 1.0)
+     - Location       : France
+  3. Add the two results for the final carbon number.
+  4. Paste the resulting gCO2eq into your paper's reproducibility section.
+

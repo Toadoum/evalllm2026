@@ -1,0 +1,110 @@
+# =============================================================================
+# EvalLLM 2026 RAG Challenge — Configuration (Mac-only build, v4.4)
+# Team: CRIL-PlotWeaver  |  Author: Sakayo Toadoum Sari
+# =============================================================================
+
+project:
+  name: "CRIL_RAG"
+  run_id: "CRIL_{retriever}_{model}"
+  version: "4.4.0"
+
+paths:
+  corpus_dir:  "data/corpus"
+  index_dir:   "data/index"
+  outputs_dir: "data/outputs"
+  cache_dir:   "data/cache"
+  logs_dir:    "logs"
+
+processing:
+  min_page_chars: 30
+
+retrieval:
+  sparse:
+    engine: "bm25s"
+    k1: 1.5
+    b: 0.75
+    top_k: 100
+  dense:
+    model: "BAAI/bge-m3"
+    device: "cpu"
+    batch_size: 8
+    max_length: 512
+    top_k: 100
+  fusion:
+    method: "score"
+    rrf_k: 60
+    weights:
+      sparse: 0.7
+      dense: 0.3
+
+reranking:
+  enabled: false
+  stage1:
+    model: "antoinelouis/crossencoder-camembert-large-mmarcoFR"
+    batch_size: 8
+    max_length: 512
+    top_k: 20
+
+generation:
+  model: "mistralai/Mistral-7B-Instruct-v0.3"
+
+  inference:
+    max_new_tokens: 768
+    temperature: 0.3
+    top_p: 0.9
+    do_sample: true
+    repetition_penalty: 1.15
+
+  context_max_chars: 10000
+
+  prompt:
+    system: |
+      Vous êtes un expert en défense et systèmes de drones. Répondez à la
+      question en vous appuyant UNIQUEMENT sur les documents fournis. Soyez
+      précis, factuel, et structuré.
+
+      FORMAT DES MARQUEURS DE SOURCE — RÈGLE STRICTE :
+      - À la fin de chaque phrase factuelle, insérez EXACTEMENT le nom du
+        fichier source entre crochets simples, par exemple : [bulletin.pdf]
+      - N'utilisez PAS "Source:", PAS de numéro de page, PAS de double-crochet.
+      - Pour une phrase non appuyée par un document (transition, en-tête,
+        connaissance générale), utilisez [0] ou aucun marqueur.
+      - Si l'information demandée n'est pas dans les documents, dites-le
+        clairement sans inventer.
+
+      EXEMPLE CORRECT :
+      Le projet X vise à moderniser la flotte.[rapport_defense.pdf] Il prévoit
+      l'acquisition de 20 unités.[rapport_defense.pdf] Cette initiative
+      s'inscrit dans une tendance plus large.[0]
+
+      EXEMPLE INCORRECT :
+      Le projet X vise à moderniser la flotte.[Source: rapport_defense.pdf |
+      page 12] Il prévoit 20 unités.[rapport_defense.pdf][15]
+    template: |
+      ### Documents de référence (utilisez ces noms exacts pour les marqueurs):
+      {context}
+
+      ### Question:
+      {query}
+
+      ### Réponse (avec marqueurs [doc.pdf] après chaque phrase factuelle):
+
+# -----------------------------------------------------------------------------
+# TASK 2 — NLI-based source attribution
+# v4.4: raised thresholds (0.70 / 0.50). The previous 0.55 / 0.35 defaults
+# attributed 95% of sentences, drowning out [0]. Calibrated against the
+# challenge's example annotation, which shows ~25% [0] rate.
+# -----------------------------------------------------------------------------
+task2:
+  nli_model: "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7"
+  nli_entail_threshold: 0.70   # >= this → attribute confidently
+  nli_weak_threshold:   0.50   # in [weak, entail) → attribute (low confidence)
+                               # below weak       → mark [0]
+  nli_max_premise_chars: 1500
+  nli_batch_size: 8
+
+submission:
+  max_retrieved: 10
+
+hardware:
+  device: "auto"

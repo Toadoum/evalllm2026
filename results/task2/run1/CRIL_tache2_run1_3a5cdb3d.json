@@ -1,0 +1,2458 @@
+{
+  "run_id": "CRIL_tache2_run1",
+  "task2_for_run": "3a5cdb3d",
+  "parameters": {
+    "method": "nli",
+    "nli_model": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+    "nli_entail_threshold": 0.7,
+    "nli_weak_threshold": 0.5,
+    "max_premise_chars": 1500,
+    "use_filename_aliases": true,
+    "device": {
+      "platform": "Darwin",
+      "platform_release": "25.4.0",
+      "processor": "arm",
+      "python_version": "3.11.9",
+      "torch_version": "2.11.0",
+      "device": "mps",
+      "gpu_name": "Apple Silicon GPU (MPS)"
+    }
+  },
+  "results": [
+    {
+      "qid": "2893733146",
+      "question": "Comment intégrer les capacités de décollage sur rampe Ski Jump du Bayraktar TB3 et les fonctionnalités de l’USV ukrainien \"Avdiyivka\" pour renforcer une stratégie navale multi-domaines ? Cette approche pourrait-elle optimiser la coordination entre drones aériens (UAV), drones de surface (USV), et systèmes de défense anti-drones comme la \"Cage de Cope\", dans le cadre d’opérations navales complexes (projection de force, défense côtière, ou guerre asymétrique) ?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_name": "ObsDrones - Bulletin de veille n3 - Mai Juin 2024.pdf",
+          "page": 7,
+          "metadata": {}
+        },
+        {
+          "rank": 2,
+          "doc_name": "ObsDrones - Bulletin de veille n2 - Mars Avril 2024.pdf",
+          "page": 9,
+          "metadata": {}
+        }
+      ],
+      "answer_sentences": [
+        {
+          "sid": "2893733146_s0",
+          "text": "Pour intégrer les capacités de décollage sur rampe Ski Jump du Bayraktar TB3 et les fonctionnalités de l’USV ukrainien \"Avdiyivka\" dans une stratégie navale multi-domaines, on pourrait envisager une approche qui optimise la coordination entre drones aériens (UAV), drones de surface (USV), et systèmes de défense anti-drones comme la \"Cage de Cope\".",
+          "source": "ObsDrones - Bulletin de veille n3 - Mai Juin 2024.pdf"
+        },
+        {
+          "sid": "2893733146_s1",
+          "text": "Voici",
+          "source": "0"
+        },
+        {
+          "sid": "2893733146_s2",
+          "text": "comment cela pourrait être mis en œuvre :",
+          "source": "ObsDrones - Bulletin de veille n3 - Mai Juin 2024.pdf"
+        },
+        {
+          "sid": "2893733146_s3",
+          "text": "Décollage",
+          "source": "0"
+        },
+        {
+          "sid": "2893733146_s4",
+          "text": "et Déploiement des UAV :",
+          "source": "ObsDrones - Bulletin de veille n3 - Mai Juin 2024.pdf"
+        },
+        {
+          "sid": "2893733146_s5",
+          "text": "Utiliser la rampe Ski Jump pour décoller rapidement des TB3, permettant une réponse rapide aux menaces aériennes ou à des opérations de surveillance.",
+          "source": "ObsDrones - Bulletin de veille n3 - Mai Juin 2024.pdf"
+        },
+        {
+          "sid": "2893733146_s6",
+          "text": "Les TB3 pourraient être utilisés pour fournir une couverture aérienne, surveiller les zones d'opérations, et collecter des informations en temps réel.",
+          "source": "ObsDrones - Bulletin de veille n3 - Mai Juin 2024.pdf"
+        },
+        {
+          "sid": "2893733146_s7",
+          "text": "Coordination avec les USV :",
+          "source": "ObsDrones - Bulletin de veille n3 - Mai Juin 2024.pdf"
+        },
+        {
+          "sid": "2893733146_s8",
+          "text": "Les USV \"Avdiyivka\" pourraient être déployés pour des missions de surveillance côtière, de ravitaillement, et de transport de matériel.",
+          "source": "ObsDrones - Bulletin de veille n3 - Mai Juin 2024.pdf"
+        },
+        {
+          "sid": "2893733146_s9",
+          "text": "Ces drones de surface pourraient être pilotés par le système de navigation Rheinmetall PATH, qui utilise l'intelligence artificielle pour une navigation optimisée.",
+          "source": "ObsDrones - Bulletin de veille n2 - Mars Avril 2024.pdf"
+        },
+        {
+          "sid": "2893733146_s10",
+          "text": "Les USV pourraient également être équipés de systèmes de détection et de reconnaissance pour aider à identifier et localiser des cibles potentielles.",
+          "source": "0"
+        },
+        {
+          "sid": "2893733146_s11",
+          "text": "Systèmes de Défense Anti-Drones :",
+          "source": "0"
+        },
+        {
+          "sid": "2893733146_s12",
+          "text": "La \"Cage de Cope\" pourrait être utilisée pour protéger les navires contre les attaques d'UAV.",
+          "source": "ObsDrones - Bulletin de veille n2 - Mars Avril 2024.pdf"
+        },
+        {
+          "sid": "2893733146_s13",
+          "text": "Elle pourrait être activée en cas de détection de drones hostiles.",
+          "source": "0"
+        },
+        {
+          "sid": "2893733146_s14",
+          "text": "Les informations collectées par les TB3 pourraient être partagées en temps réel avec les systèmes de défense anti-drones, permettant une réponse rapide et coordonnée.",
+          "source": "ObsDrones - Bulletin de veille n3 - Mai Juin 2024.pdf"
+        },
+        {
+          "sid": "2893733146_s15",
+          "text": "Optimisation de la Coordination :",
+          "source": "ObsDrones - Bulletin de veille n3 - Mai Juin 2024.pdf"
+        },
+        {
+          "sid": "2893733146_s16",
+          "text": "Utiliser des plateformes de communication avancées pour partager les données entre les différents systèmes (TB3, USV, \"Cage de Cope\").",
+          "source": "ObsDrones - Bulletin de veille n2 - Mars Avril 2024.pdf"
+        },
+        {
+          "sid": "2893733146_s17",
+          "text": "Développer des protocoles de coordination entre les UAV, les USV, et les systèmes de défense pour une réponse cohérente aux menaces.",
+          "source": "ObsDrones - Bulletin de veille n3 - Mai Juin 2024.pdf"
+        },
+        {
+          "sid": "2893733146_s18",
+          "text": "Intégrer des capacités de reconnaissance et de combat pour les USV, permettant une action directe contre des cibles identifiées.",
+          "source": "ObsDrones - Bulletin de veille n3 - Mai Juin 2024.pdf"
+        },
+        {
+          "sid": "2893733146_s19",
+          "text": "Cette approche pourrait optimiser la coordination entre les différents systèmes, renforçant ainsi la capacité de projection de force, la défense côtière, et la guerre asymétrique.",
+          "source": "ObsDrones - Bulletin de veille n3 - Mai Juin 2024.pdf"
+        },
+        {
+          "sid": "2893733146_s20",
+          "text": "Elle permettrait une réponse rapide et efficace aux menaces aériennes et sur la surface, tout en assurant la protection des navires contre les attaques d'UAV.",
+          "source": "ObsDrones - Bulletin de veille n3 - Mai Juin 2024.pdf"
+        }
+      ]
+    },
+    {
+      "qid": "2698834681",
+      "question": "Comment les défis d’efficacité énergétique des systèmes de propulsion thermique à petite échelle influencent-ils l’endurance opérationnelle et l’adéquation aux missions des drones tactiques de Classe II, comparativement aux capacités d’endurance prolongée des drones MALE/HALE alimentés par énergie solaire ou hydrogène ? Cette comparaison doit être analysée spécifiquement dans le cadre des scénarios modernes de guerre par drones.",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_name": "moschetta-2018-les-futurs-systemes-de-drones.pdf",
+          "page": 7,
+          "metadata": {}
+        },
+        {
+          "rank": 2,
+          "doc_name": "20120606-NP-CICDE-RDIA-2012-010-ESDA-2012_future-DIA-3.3.8.pdf",
+          "page": 18,
+          "metadata": {}
+        }
+      ],
+      "answer_sentences": [
+        {
+          "sid": "2698834681_s0",
+          "text": "Les défis d'efficacité énergétique des systèmes de propulsion thermique à petite échelle limitent l'endurance opérationnelle des drones tactiques de Classe II, qui sont principalement alimentés par des batteries lithium basées sur la chimie, offrant environ 250 Wh/kg.",
+          "source": "moschetta-2018-les-futurs-systemes-de-drones.pdf"
+        },
+        {
+          "sid": "2698834681_s1",
+          "text": "En comparaison, les drones de haute altitude et longue endurance (HALE) comme les systèmes MALE peuvent bénéficier d'énergies solaires et de piles à hydrogène, qui offrent respectivement entre 600 et 1 000 Wh/kg et jusqu'à 10 kWh/kg pour l'essence.",
+          "source": "0"
+        },
+        {
+          "sid": "2698834681_s2",
+          "text": "Cette différence d'énergie disponible a des implications significatives pour l'endurance et l'adéquation aux missions.",
+          "source": "0"
+        },
+        {
+          "sid": "2698834681_s3",
+          "text": "Les drones tactiques de Classe II, avec leur propulsion thermique, ont une autonomie limitée et sont généralement conçus pour des missions de courte durée, généralement dans le cadre de liaisons de type LOS (Line of Sight) avec une portée pratique de 100 à 150 kilomètres.",
+          "source": "moschetta-2018-les-futurs-systemes-de-drones.pdf"
+        },
+        {
+          "sid": "2698834681_s4",
+          "text": "Leur petite taille et la densité énergétique limitée de leurs batteries les rendent moins adaptés aux missions de longue durée ou à grande portée.",
+          "source": "0"
+        },
+        {
+          "sid": "2698834681_s5",
+          "text": "En revanche, les drones MALE et HALE, alimentés par des sources d'énergie solaire et hydrogène, peuvent maintenir une présence aérienne prolongée, voire en permanence, ce qui leur permet d'exécuter des missions de renseignement et de surveillance sur de vastes zones d'étendue limitée pendant de nombreuses heures ou même des jours.",
+          "source": "0"
+        },
+        {
+          "sid": "2698834681_s6",
+          "text": "Cette capacité d'endurance prolongée leur donne une polyvalence et une flexibilité opérationnelle supérieures, permettant de réaliser des actions de niveau opératif, stratégique ou tactique en fonction des besoins exprimés.",
+          "source": "20120606-NP-CICDE-RDIA-2012-010-ESDA-2012_future-DIA-3.3.8.pdf"
+        },
+        {
+          "sid": "2698834681_s7",
+          "text": "Dans le cadre des scénarios modernes de guerre par drones",
+          "source": "0"
+        },
+        {
+          "sid": "2698834681_s8",
+          "text": ", cette différence d'endurance entre les drones tactiques de Classe II et les drones MALE/HALE est cruciale.",
+          "source": "moschetta-2018-les-futurs-systemes-de-drones.pdf"
+        },
+        {
+          "sid": "2698834681_s9",
+          "text": "Les drones tactiques de Classe II sont mieux adaptés aux missions de courte durée nécessitant une grande mobilité et une réactivité rapide, tandis que les drones MALE/HALE peuvent maintenir une présence aérienne continue pour des missions de renseignement et de surveillance sur de vastes zones, contribuant ainsi à une surveillance constante et à une couverture opérationnelle plus étendue.",
+          "source": "20120606-NP-CICDE-RDIA-2012-010-ESDA-2012_future-DIA-3.3.8.pdf"
+        }
+      ]
+    },
+    {
+      "qid": "0276992566",
+      "question": "Quels sont les défis opérationnels et les enjeux éthiques posés par le déploiement des UCAV (véhicules aériens de combat sans pilote), et comment ces défis se comparent-ils aux vulnérabilités révélées par l’utilisation de petits drones low-cost dans les conflits modernes, ainsi qu'aux contre-mesures spécifiques issues du programme MILAD (comme BOREADES ou BASSALT) ?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_name": "20150318-NP-CICDE-CEIA-3.3.8-UCAV-UCAS-2015.pdf",
+          "page": 30,
+          "metadata": {}
+        },
+        {
+          "rank": 2,
+          "doc_name": "r20-7111.pdf",
+          "page": 36,
+          "metadata": {}
+        }
+      ],
+      "answer_sentences": [
+        {
+          "sid": "0276992566_s0",
+          "text": "Le déploiement des UCAV (véhicules aériens de combat sans pilote) soulève plusieurs défis opérationnels et enjeux éthiques.",
+          "source": "20150318-NP-CICDE-CEIA-3.3.8-UCAV-UCAS-2015.pdf"
+        },
+        {
+          "sid": "0276992566_s1",
+          "text": "Opérationnellement, ces drones nécessitent une bonne perception de l'environnement grâce à des capteurs grand champ embarqués pour compenser l'absence de l'œil humain.",
+          "source": "20150318-NP-CICDE-CEIA-3.3.8-UCAV-UCAS-2015.pdf"
+        },
+        {
+          "sid": "0276992566_s2",
+          "text": "Ils doivent également fournir des informations aux opérateurs pour décider de l'ouverture du feu et évaluer les résultats des frappes.",
+          "source": "0"
+        },
+        {
+          "sid": "0276992566_s3",
+          "text": "De plus, des formations spécifiques sont nécessaires pour les acteurs de la chaîne de mise en œuvre.",
+          "source": "20150318-NP-CICDE-CEIA-3.3.8-UCAV-UCAS-2015.pdf"
+        },
+        {
+          "sid": "0276992566_s4",
+          "text": "Éthiquement, les problématiques liées à la distanciation émotionnelle, au risque d'abaissement du seuil de recours à la force et à la remise en question des valeurs combattantes des militaires sont soulignées.",
+          "source": "0"
+        },
+        {
+          "sid": "0276992566_s5",
+          "text": "Il est crucial d'appliquer les mêmes principes éthiques et juridiques que pour les systèmes de combat traditionnels.",
+          "source": "0"
+        },
+        {
+          "sid": "0276992566_s6",
+          "text": "Comparativement, l'utilisation de petits drones low-cost dans les conflits modernes révèle des vulnérabilités dans la défense aérienne traditionnelle.",
+          "source": "r20-7111.pdf"
+        },
+        {
+          "sid": "0276992566_s7",
+          "text": "Ces drones sont mobiles, difficiles à localiser, peu détectables par les défenses sol-air classiques et coûteux à neutraliser par des tirs de missiles.",
+          "source": "0"
+        },
+        {
+          "sid": "0276992566_s8",
+          "text": "Cela soulève des préoccupations sur la protection des forces à l'extérieur.",
+          "source": "r20-7111.pdf"
+        },
+        {
+          "sid": "0276992566_s9",
+          "text": "Pour répondre à ces défis, des contre-mesures spécifiques ont été développées dans le cadre du programme MILAD.",
+          "source": "0"
+        },
+        {
+          "sid": "0276992566_s10",
+          "text": "Le système BOREADES, multi-senseurs et multi-effecteurs, agit par brouillage et leurrage et a été acquis pour couvrir les besoins de la défense nationale et des opérations extérieures.",
+          "source": "0"
+        },
+        {
+          "sid": "0276992566_s11",
+          "text": "De plus, des initiatives comme la solution BASSALT de l'Armée de l'air et l'expérimentation de véhicules de l'avant-blindé (VAB) adaptés à la lutte anti-drones sont en cours",
+          "source": "0"
+        }
+      ]
+    },
+    {
+      "qid": "7809587236",
+      "question": "Quelles sont les différences en termes de cas d'usage opérationnels, de capacités d'emport et de contextes de déploiement entre les drones militaires dans les environnements contestés ou à haut risque, tels que le Sahel, l'Indo-Pacifique ou le Moyen-Orient ? Plus précisément, comment ces caractéristiques influencent-elles leur adéquation pour des missions militaires de surveillance et de frappe dans ces régions ?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_name": "l17b2048-tvii_rapport-avis.pdf",
+          "page": 169,
+          "metadata": {}
+        },
+        {
+          "rank": 2,
+          "doc_name": "Obsdrones - Bulletin-de-veille-n05-septembre-octobre.pdf",
+          "page": 12,
+          "metadata": {}
+        }
+      ],
+      "answer_sentences": [
+        {
+          "sid": "7809587236_s0",
+          "text": "Les drones militaires dans les environnements contestés ou à haut risque, tels que le Sahel, l'Indo-Pacifique ou le Moyen-Orient, présentent des différences notables en termes de cas d'usage opérationnels, de capacités d'emport et de contextes de déploiement, qui influencent leur adéquation pour des missions de surveillance et de frappe.",
+          "source": "l17b2048-tvii_rapport-avis.pdf"
+        },
+        {
+          "sid": "7809587236_s1",
+          "text": "Sahel :",
+          "source": "0"
+        },
+        {
+          "sid": "7809587236_s2",
+          "text": "Dans le Sahel, les drones sont souvent utilisés pour des missions de surveillance et de reconnaissance, notamment pour repérer les mouvements des groupes terroristes.",
+          "source": "0"
+        },
+        {
+          "sid": "7809587236_s3",
+          "text": "Les drones peuvent être légers et maniables pour être déployés rapidement dans des zones difficiles d'accès.",
+          "source": "l17b2048-tvii_rapport-avis.pdf"
+        },
+        {
+          "sid": "7809587236_s4",
+          "text": "Ils peuvent avoir une capacité d'emport limitée, mais suffisante pour des équipements de communication et de surveillance.",
+          "source": "Obsdrones - Bulletin-de-veille-n05-septembre-octobre.pdf"
+        },
+        {
+          "sid": "7809587236_s5",
+          "text": "Le contexte de déploiement implique souvent des opérations de petite échelle et des conditions météorologiques variées.",
+          "source": "0"
+        },
+        {
+          "sid": "7809587236_s6",
+          "text": "Indo-Pacifique :",
+          "source": "0"
+        },
+        {
+          "sid": "7809587236_s7",
+          "text": "Dans cette région, les drones peuvent être utilisés pour des missions de surveillance maritime et aérienne, ainsi que pour la protection des navires de commerce.",
+          "source": "l17b2048-tvii_rapport-avis.pdf"
+        },
+        {
+          "sid": "7809587236_s8",
+          "text": "Les drones de surveillance maritime peuvent avoir une grande autonomie et un rayon d'action étendu, nécessaires pour couvrir de vastes zones d'eau.",
+          "source": "Obsdrones - Bulletin-de-veille-n05-septembre-octobre.pdf"
+        },
+        {
+          "sid": "7809587236_s9",
+          "text": "Ils peuvent également avoir des capacités d'emport plus importantes, permettant l'installation de systèmes de reconnaissance et de communication avancés.",
+          "source": "0"
+        },
+        {
+          "sid": "7809587236_s10",
+          "text": "Le contexte de déploiement implique souvent des opérations de grande échelle et des conditions météorologiques changeantes.",
+          "source": "l17b2048-tvii_rapport-avis.pdf"
+        },
+        {
+          "sid": "7809587236_s11",
+          "text": "Moyen-Orient :",
+          "source": "0"
+        },
+        {
+          "sid": "7809587236_s12",
+          "text": "Dans le Moyen-Orient, les drones peuvent être utilisés pour des missions de frappe et de surveillance, notamment dans le cadre des conflits israélo-palestiniens.",
+          "source": "l17b2048-tvii_rapport-avis.pdf"
+        },
+        {
+          "sid": "7809587236_s13",
+          "text": "Les drones de frappe peuvent avoir une capacité d'emport plus importante, permettant l'installation de systèmes de guidage et de munitions.",
+          "source": "Obsdrones - Bulletin-de-veille-n05-septembre-octobre.pdf"
+        },
+        {
+          "sid": "7809587236_s14",
+          "text": "Le contexte de déploiement implique souvent des opérations de grande intensité et des conditions de combat dynamiques.",
+          "source": "l17b2048-tvii_rapport-avis.pdf"
+        },
+        {
+          "sid": "7809587236_s15",
+          "text": "Ces caractéristiques influencent l'adéquation des drones pour des missions militaires de surveillance et de frappe dans ces régions en déterminant leur capacité à fonctionner efficacement dans des conditions variées et en répondant aux besoins spécifiques de chaque contexte.",
+          "source": "l17b2048-tvii_rapport-avis.pdf"
+        }
+      ]
+    },
+    {
+      "qid": "9653967901",
+      "question": "Quelles sont les différences majeures entre les drones d'attaque aériens (UCAS) pour la supériorité aérienne et les drones tactiques maritimes à décollage et atterrissage verticaux (VTOL) en termes d'empreinte logistique (déploiement, transport, dépendance aux infrastructures), de niveau d'autonomie (degré d'indépendance opérationnelle, contraintes techniques ou éthiques), et d'intégration dans les cadres militaires existants, notamment dans des environnements non permissifs ou contestés ?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_name": "20120606-NP-CICDE-RDIA-2012-010-ESDA-2012_future-DIA-3.3.8.pdf",
+          "page": 30,
+          "metadata": {}
+        },
+        {
+          "rank": 2,
+          "doc_name": "bm-195-drones-sous-marins.pdf",
+          "page": 1,
+          "metadata": {}
+        }
+      ],
+      "answer_sentences": [
+        {
+          "sid": "9653967901_s0",
+          "text": "Les drones d'attaque aériens (UCAS) et les drones tactiques maritimes à décollage et atterrissage verticaux (VTOL) présentent des différences notables en termes d'empreinte logistique, de niveau d'autonomie et d'intégration dans les cadres militaires existants :",
+          "source": "bm-195-drones-sous-marins.pdf"
+        },
+        {
+          "sid": "9653967901_s1",
+          "text": "Empreinte logistique :",
+          "source": "0"
+        },
+        {
+          "sid": "9653967901_s2",
+          "text": "Les drones d'attaque aériens sont conçus pour minimiser leur empreinte logistique, nécessitant une empreinte logistique minimaliste pour opérer à partir de terrains non préparés (classe I et II).",
+          "source": "20120606-NP-CICDE-RDIA-2012-010-ESDA-2012_future-DIA-3.3.8.pdf"
+        },
+        {
+          "sid": "9653967901_s3",
+          "text": "Les VTOL, en revanche, peuvent être plus encombrants et nécessiter une plateforme aéronautique pour leur déploiement, même si certains peuvent être aérotransportables.",
+          "source": "20120606-NP-CICDE-RDIA-2012-010-ESDA-2012_future-DIA-3.3.8.pdf"
+        },
+        {
+          "sid": "9653967901_s4",
+          "text": "Niveau d'autonomie :",
+          "source": "0"
+        },
+        {
+          "sid": "9653967901_s5",
+          "text": "Les drones d'attaque aériens sont spécifiquement conçus pour évoluer dans des environnements non permissifs, avec des capacités intrinsèques à leur survie (furtivité, autoprotection).",
+          "source": "20120606-NP-CICDE-RDIA-2012-010-ESDA-2012_future-DIA-3.3.8.pdf"
+        },
+        {
+          "sid": "9653967901_s6",
+          "text": "Les VTOL, en tant que drones tactiques maritimes, sont souvent intégrés au système de combat du bâtiment porteur, comme les hélicoptères embarqués, et peuvent être déployés depuis une plateforme aéronautique en raison des particularités du milieu opérationnel et du mouvement du bâtiment porteur.",
+          "source": "bm-195-drones-sous-marins.pdf"
+        },
+        {
+          "sid": "9653967901_s7",
+          "text": "Intégration dans les cadres militaires existants :",
+          "source": "bm-195-drones-sous-marins.pdf"
+        },
+        {
+          "sid": "9653967901_s8",
+          "text": "Les drones d'attaque aériens sont conçus pour peser le moins possible sur les flux logistiques et s'adapter à leur environnement de mise en œuvre, avec des rechanges et consommables homogènes avec l'environnement d'emploi.",
+          "source": "20120606-NP-CICDE-RDIA-2012-010-ESDA-2012_future-DIA-3.3.8.pdf"
+        },
+        {
+          "sid": "9653967901_s9",
+          "text": "Les VTOL sont intégrés au système de combat du bâtiment porteur, comme les hélicoptères embarqués, et sont conçus pour minimiser les contraintes d'intégration dans l'espace aérien.",
+          "source": "0"
+        },
+        {
+          "sid": "9653967901_s10",
+          "text": "Environnements non permissifs ou contestés :",
+          "source": "bm-195-drones-sous-marins.pdf"
+        },
+        {
+          "sid": "9653967901_s11",
+          "text": "Les drones d'attaque aériens sont mieux adaptés à des environnements non permissifs, avec des capacités intrinsèques à leur survie.",
+          "source": "20120606-NP-CICDE-RDIA-2012-010-ESDA-2012_future-DIA-3.3.8.pdf"
+        },
+        {
+          "sid": "9653967901_s12",
+          "text": "Les VTOL, en tant que drones tactiques maritimes, sont conçus pour opérer dans des environnements maritimes contestés, en intégrant les capacités de la marine.",
+          "source": "bm-195-drones-sous-marins.pdf"
+        },
+        {
+          "sid": "9653967901_s13",
+          "text": "Contraintes techniques et éthiques :",
+          "source": "0"
+        },
+        {
+          "sid": "9653967901_s14",
+          "text": "Les drones d'attaque aériens peuvent être plus autonomes, mais l'étape naturelle suivante est d'envisager des systèmes capables d'accomplir les missions assignées de manière autonome et adaptative, ce qui soulève des questions éthiques et juridiques.",
+          "source": "bm-195-drones-sous-marins.pdf"
+        },
+        {
+          "sid": "9653967901_s15",
+          "text": "Les VTOL, en tant que drones tactiques maritimes, peuvent être plus autonomes dans des environnements maritimes, mais l'utilisation de tels drones pour des tirs de munitions reste difficile à envisager pour des raisons éthiques.",
+          "source": "bm-195-drones-sous-marins.pdf"
+        }
+      ]
+    },
+    {
+      "qid": "6298926920",
+      "question": "Comment les drones Geran-3 (Shahed 238), Altius 600M et Orion MALE se comparent-ils en termes de capacités opérationnelles, de vulnérabilités et d’avantages stratégiques dans le contexte du conflit Ukraine-Russie, en s’appuyant sur leurs caractéristiques techniques et leur utilisation au combat observée ?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_name": "ObsDrones - Bulletin de veille n7 - janvier-février 2025.pdf",
+          "page": 5,
+          "metadata": {}
+        },
+        {
+          "rank": 2,
+          "doc_name": "ObsDrones - bulletin de veille n°10 - juillet-août 2025.pdf",
+          "page": 6,
+          "metadata": {}
+        }
+      ],
+      "answer_sentences": [
+        {
+          "sid": "6298926920_s0",
+          "text": "Les drones Geran-3 (Shahed 238), Altius 600M et Orion MALE présentent des caractéristiques techniques et des capacités opérationnelles distinctes, chacun ayant des avantages et des vulnérabilités spécifiques dans le contexte du conflit Ukraine-Russie.",
+          "source": "ObsDrones - Bulletin de veille n7 - janvier-février 2025.pdf"
+        },
+        {
+          "sid": "6298926920_s1",
+          "text": "Geran-3 (Shahed 238) / Geran-3 :",
+          "source": "0"
+        },
+        {
+          "sid": "6298926920_s2",
+          "text": "Capacités opérationnelles :",
+          "source": "0"
+        },
+        {
+          "sid": "6298926920_s3",
+          "text": "Le Geran-3 est un drone kamikaze capable de voler à des vitesses allant jusqu'à 600 km/h (800 km/h en phase d'attaque) et de parcourir une distance de 2 500 km.",
+          "source": "0"
+        },
+        {
+          "sid": "6298926920_s4",
+          "text": "Il a une MTOW de plus de 200 kg et une CU de 50 kg.",
+          "source": "0"
+        },
+        {
+          "sid": "6298926920_s5",
+          "text": "Il est équipé d'un réacteur (Toloue 10 ou 13) qui lui permet d'atteindre des vitesses élevées.",
+          "source": "0"
+        },
+        {
+          "sid": "6298926920_s6",
+          "text": "Vulnérabilités : Bien que la vitesse et la puissance du Geran-3 puissent le protéger contre certaines armes légères et canons AA, il est plus vulnérable aux missiles IR en raison de sa signature thermique accrue.",
+          "source": "0"
+        },
+        {
+          "sid": "6298926920_s7",
+          "text": "Avantages stratégiques : Son vaste rayon d'action et sa vitesse élevée lui permettent de frapper des cibles à distance et de revenir rapidement, ce qui limite la possibilité de riposte de l'adversaire.",
+          "source": "0"
+        },
+        {
+          "sid": "6298926920_s8",
+          "text": "Cependant, sa vulnérabilité aux missiles IR peut être un point faible.",
+          "source": "ObsDrones - bulletin de veille n°10 - juillet-août 2025.pdf"
+        },
+        {
+          "sid": "6298926920_s9",
+          "text": "Altius 600M :",
+          "source": "0"
+        },
+        {
+          "sid": "6298926920_s10",
+          "text": "Capacités opérationnelles :",
+          "source": "0"
+        },
+        {
+          "sid": "6298926920_s11",
+          "text": "L'Altius 600M est un drone de haute altitude et longue endurance (HALE) capable de voler pendant de longues périodes.",
+          "source": "0"
+        },
+        {
+          "sid": "6298926920_s12",
+          "text": "Il a été utilisé en Ukraine pour des missions de surveillance et de reconnaissance, et a été déployé en combat de nuit.",
+          "source": "0"
+        },
+        {
+          "sid": "6298926920_s13",
+          "text": "Vulnérabilités : Bien que l'Altius 600M ait une endurance élevée, il est vulnérable aux défenses aériennes traditionnelles, en particulier aux missiles IR.",
+          "source": "0"
+        },
+        {
+          "sid": "6298926920_s14",
+          "text": "Avantages stratégiques :",
+          "source": "0"
+        },
+        {
+          "sid": "6298926920_s15",
+          "text": "Son endurance et sa capacité à rester en vol pendant de longues périodes lui permettent de surveiller et de frapper des cibles à longue distance.",
+          "source": "0"
+        },
+        {
+          "sid": "6298926920_s16",
+          "text": "L'utilisation de l'Altius 600M par l'Ukraine montre sa capacité à frapper des cibles profondes en Russie.",
+          "source": "0"
+        },
+        {
+          "sid": "6298926920_s17",
+          "text": "Orion MALE :",
+          "source": "0"
+        },
+        {
+          "sid": "6298926920_s18",
+          "text": "Capacités opérationnelles :",
+          "source": "0"
+        },
+        {
+          "sid": "6298926920_s19",
+          "text": "L'Orion est un drone de moyenne altitude et longue endurance (MALE) utilisé pour des missions de surveillance et de reconnaissance.",
+          "source": "0"
+        },
+        {
+          "sid": "6298926920_s20",
+          "text": "Il a été intercepté par des drones ukrainiens, ce qui suggère qu'il est vulnérable à des défenses aériennes modernes.",
+          "source": "ObsDrones - bulletin de veille n°10 - juillet-août 2025.pdf"
+        },
+        {
+          "sid": "6298926920_s21",
+          "text": "Vulnérabilités :",
+          "source": "0"
+        },
+        {
+          "sid": "6298926920_s22",
+          "text": "L'Orion est vulnérable aux défenses aériennes traditionnelles et aux drones de combat, comme ceux utilisés par l'Ukraine.",
+          "source": "ObsDrones - bulletin de veille n°10 - juillet-août 2025.pdf"
+        },
+        {
+          "sid": "6298926920_s23",
+          "text": "Avantages stratégiques : Bien que l'Orion soit vulnérable",
+          "source": "0"
+        },
+        {
+          "sid": "6298926920_s24",
+          "text": ", il peut fournir des informations précieuses sur les mouvements de troupes et les cibles stratégiques de l'adversaire.",
+          "source": "0"
+        },
+        {
+          "sid": "6298926920_s25",
+          "text": "Son interception par des drones ukrainiens montre la progression des capacités",
+          "source": "ObsDrones - bulletin de veille n°10 - juillet-août 2025.pdf"
+        }
+      ]
+    },
+    {
+      "qid": "7464256784",
+      "question": "Quels sont les avantages opérationnels comparés des UCAV (Unmanned Combat Aerial Vehicle) et des aérostats captifs en termes de :\n- persistance sur zone,\n- adaptabilité multi-missions,\n- et protection des forces,\ndans les contextes militaires modernes ?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_name": "20150318-NP-CICDE-CEIA-3.3.8-UCAV-UCAS-2015.pdf",
+          "page": 25,
+          "metadata": {}
+        },
+        {
+          "rank": 2,
+          "doc_name": "20190215_NP_CICDE_ETIA-3.3.15_BALLONS.pdf",
+          "page": 22,
+          "metadata": {}
+        }
+      ],
+      "answer_sentences": [
+        {
+          "sid": "7464256784_s0",
+          "text": "En termes de persistance sur zone, les UCAV (Unmanned Combat Aerial Vehicle) offrent une forte persistance, ce qui les rend particulièrement adaptés pour des frappes d'opportunité sur divers types de cibles (terrestres, aériennes, maritimes, sous-marines) et pour des missions nécessitant une bonne permanence sur zone, comme le relais de transmission par exemple.",
+          "source": "20150318-NP-CICDE-CEIA-3.3.8-UCAV-UCAS-2015.pdf"
+        },
+        {
+          "sid": "7464256784_s1",
+          "text": "Les aérostats captifs, quant à eux, proposent une permanence sans égale, renforçant la capacité C4ISR locale et complétant d'autres moyens de surveillance.",
+          "source": "20190215_NP_CICDE_ETIA-3.3.15_BALLONS.pdf"
+        },
+        {
+          "sid": "7464256784_s2",
+          "text": "En termes d'adaptabilité multi-missions, les UCAV peuvent contribuer à la mise en œuvre des principes de l'action militaire en renforçant l'autonomie d'appréciation de situation, de décision et d'action, en améliorant la réactivité et la réversibilité de l'action militaire.",
+          "source": "20150318-NP-CICDE-CEIA-3.3.8-UCAV-UCAS-2015.pdf"
+        },
+        {
+          "sid": "7464256784_s3",
+          "text": "Ils peuvent également être utilisés pour la surveillance embarquée de capteurs ISR, renforçant ainsi la concentration des efforts.",
+          "source": "0"
+        },
+        {
+          "sid": "7464256784_s4",
+          "text": "Les aérostats captifs, pour leur part, sont très adaptés aux missions de l'artillerie, offrant des capacités d'aide à la décision, de surveillance de l'espace de bataille, d'acquisition et de désignation d'objectifs, et des capacités multi-missions, notamment dans le cadre de la lutte anti-drones, de la protection de la force et de la lutte contre les roquettes et les mortiers.",
+          "source": "20190215_NP_CICDE_ETIA-3.3.15_BALLONS.pdf"
+        },
+        {
+          "sid": "7464256784_s5",
+          "text": "En termes de protection des forces, les UCAV permettent d'agir sur de vastes zones de manière plus sûre, en particulier en milieu non permissif, grâce à leur absence de risque de perte ou de capture de l'équipage.",
+          "source": "20150318-NP-CICDE-CEIA-3.3.8-UCAV-UCAS-2015.pdf"
+        },
+        {
+          "sid": "7464256784_s6",
+          "text": "Les aérostats captifs contribuent à renforcer la force protection des éléments déployés en surveillant continuellement les alentours, renforçant ainsi la protection du site.",
+          "source": "20190215_NP_CICDE_ETIA-3.3.15_BALLONS.pdf"
+        }
+      ]
+    },
+    {
+      "qid": "5573895218",
+      "question": "Quelles sont les différences entre le drone autonome Kargu et le drone armé MQ-9 Reaper en matière de détection des cibles, de prise de décision pour l’engagement et de flexibilité opérationnelle, notamment en termes d’autonomie, de supervision humaine et d’adaptabilité aux environnements électromagnétiques ou urbains ?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_name": "r20-7111.pdf",
+          "page": 38,
+          "metadata": {}
+        },
+        {
+          "rank": 2,
+          "doc_name": "PREMIERS TIRS D’EXPÉRIMENTATION EN FRANCE POUR LE DRONE REAPER _ Ministère des Armées et des Anciens combattants.pdf",
+          "page": 4,
+          "metadata": {}
+        }
+      ],
+      "answer_sentences": [
+        {
+          "sid": "5573895218_s0",
+          "text": "Le drone autonome Kargu et le drone armé MQ-9",
+          "source": "0"
+        },
+        {
+          "sid": "5573895218_s1",
+          "text": "Reaper présentent des différences notables en matière de détection des cibles, de prise de décision pour l’engagement et de flexibilité opérationnelle, notamment en termes d’autonomie, de supervision humaine et d’adaptabilité aux environnements électromagnétiques ou urbains.",
+          "source": "r20-7111.pdf"
+        },
+        {
+          "sid": "5573895218_s2",
+          "text": "En termes de détection des cibles, le Kargu, étant autonome, utilise une pré-programmation et de l'intelligence artificielle pour détecter ses cibles.",
+          "source": "r20-7111.pdf"
+        },
+        {
+          "sid": "5573895218_s3",
+          "text": "Le MQ-9 Reaper, en revanche, est majoritairement télé-opéré, ce qui signifie qu'il est relié à sa station de commande par des liaisons radios pour la détection et la confirmation des cibles.",
+          "source": "0"
+        },
+        {
+          "sid": "5573895218_s4",
+          "text": "Pour la prise de décision pour l’engagement, le Reaper nécessite une supervision humaine constante,",
+          "source": "0"
+        },
+        {
+          "sid": "5573895218_s5",
+          "text": "car les pilotes peuvent annuler une frappe jusqu'au dernier moment.",
+          "source": "0"
+        },
+        {
+          "sid": "5573895218_s6",
+          "text": "Le Kargu, en tant que drone autonome, prendrait ses propres décisions basées sur sa programmation et son IA, ce qui pourrait entraîner des erreurs non négligeables comme des fausses cibles et des dommages collatéraux.",
+          "source": "r20-7111.pdf"
+        },
+        {
+          "sid": "5573895218_s7",
+          "text": "En ce qui concerne l'autonomie, le Reaper est dépendant des liaisons radios pour le retour vidéo de la mission et la communication avec le pilote, tandis que le Kargu, étant autonome, peut naviguer indépendamment sans ces contraintes.",
+          "source": "r20-7111.pdf"
+        },
+        {
+          "sid": "5573895218_s8",
+          "text": "Cependant, l'absence de liaisons radios chez le Kargu peut rendre sa neutralisation plus difficile, en particulier dans des zones urbaines.",
+          "source": "0"
+        },
+        {
+          "sid": "5573895218_s9",
+          "text": "En termes de supervision humaine, le Reaper nécessite un équipage de quatre personnes pour piloter et superviser la mission, tandis que le Kargu pourrait être opéré par un pilote unique ou même de manière autonome.",
+          "source": "PREMIERS TIRS D’EXPÉRIMENTATION EN FRANCE POUR LE DRONE REAPER _ Ministère des Armées et des Anciens combattants.pdf"
+        },
+        {
+          "sid": "5573895218_s10",
+          "text": "Enfin, en ce qui concerne l'adaptabilité aux environnements électromagnétiques ou urbains, le Reaper, avec ses liaisons radios, peut être plus vulnérable au brouillage dans ces environnements.",
+          "source": "0"
+        },
+        {
+          "sid": "5573895218_s11",
+          "text": "Le Kargu, en étant autonome, pourrait être moins vulnérable à ces contraintes, mais son efficacité dépendrait de la qualité de son IA et de sa capacité à naviguer et à détecter les cibles dans ces conditions.",
+          "source": "r20-7111.pdf"
+        }
+      ]
+    },
+    {
+      "qid": "0085330444",
+      "question": "Quelles sont les distinctions entre le drone naval ukrainien Sea Baby (USV) et le drone aérien Delair UX 11 utilisé par les Forces armées en Nouvelle-Calédonie en termes :\n- d’environnement opérationnel,\n- d’autonomie et de niveau de pilotage,\n- et d’applications stratégiques ?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_name": "Bulletin de veille d’actualité - Septembre 2025.pdf",
+          "page": 8,
+          "metadata": {}
+        },
+        {
+          "rank": 2,
+          "doc_name": "l17b2048-tvii_rapport-avis.pdf",
+          "page": 64,
+          "metadata": {}
+        }
+      ],
+      "answer_sentences": [
+        {
+          "sid": "0085330444_s0",
+          "text": "D'après les informations fournies, il n'est pas possible de comparer directement le drone naval ukrainien Sea Baby (USV) avec le drone aérien Delair UX 11 utilisé par les Forces armées en Nouvelle-Calédonie, car le passage 1 ne mentionne pas de détails sur le Delair UX 11.",
+          "source": "0"
+        },
+        {
+          "sid": "0085330444_s1",
+          "text": "Seul le Sea Baby est décrit, et il s'agit d'un USV (Unmanned Surface Vehicle) utilisé par l'Ukraine.",
+          "source": "0"
+        },
+        {
+          "sid": "0085330444_s2",
+          "text": "Voici les informations disponibles sur le Sea Baby en termes d'environnement opérationnel, d'autonomie et de niveau de pilotage :",
+          "source": "l17b2048-tvii_rapport-avis.pdf"
+        },
+        {
+          "sid": "0085330444_s3",
+          "text": "Environnement opérationnel :",
+          "source": "0"
+        },
+        {
+          "sid": "0085330444_s4",
+          "text": "Le Sea Baby est un USV, donc opéré en environnement maritime.",
+          "source": "Bulletin de veille d’actualité - Septembre 2025.pdf"
+        },
+        {
+          "sid": "0085330444_s5",
+          "text": "Autonomie :",
+          "source": "0"
+        },
+        {
+          "sid": "0085330444_s6",
+          "text": "Le passage ne donne pas de détails spécifiques sur l'autonomie du Sea Baby.",
+          "source": "l17b2048-tvii_rapport-avis.pdf"
+        },
+        {
+          "sid": "0085330444_s7",
+          "text": "Niveau de pilotage :",
+          "source": "0"
+        },
+        {
+          "sid": "0085330444_s8",
+          "text": "Le Sea Baby est décrit comme opéré en autonomie supervisée depuis un centre d'opérations à distance (ROC).",
+          "source": "l17b2048-tvii_rapport-avis.pdf"
+        },
+        {
+          "sid": "0085330444_s9",
+          "text": "Pour comparer ces aspects avec le Delair UX 11, nous aurions besoin de plus de détails sur ce drone aérien, qui est un UAV (Unmanned Aerial Vehicle) selon le passage 2.",
+          "source": "l17b2048-tvii_rapport-avis.pdf"
+        }
+      ]
+    },
+    {
+      "qid": "4810157716",
+      "question": "Quelles sont les différences entre le drone ORKA (France), la munition loiterante moyenne portée (LM/MP) sud-coréenne et le drone kamikaze Hellhound S3 (États-Unis) en termes d’endurance opérationnelle, de flexibilité des charges utiles et d’adéquation aux missions maritimes par rapport aux missions terrestres, en s’appuyant sur leurs caractéristiques techniques et leurs cas d’usage prévus ?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_name": "NP_rapport_parlementaire_drone.pdf",
+          "page": 67,
+          "metadata": {}
+        },
+        {
+          "rank": 2,
+          "doc_name": "ObsDrones - Bulletin de veille n°8 - mars-avril 2025.pdf",
+          "page": 8,
+          "metadata": {}
+        }
+      ],
+      "answer_sentences": [
+        {
+          "sid": "4810157716_s0",
+          "text": "En comparant les caractéristiques techniques et les cas d'usage prévus du drone ORKA (France), de la munition loiterante moyenne portée (LM/MP) sud-coréenne et du drone kamikaze Hellhound S3 (États-Unis), on peut noter les différences suivantes en termes d'endurance opérationnelle, de flexibilité des charges utiles et d'adéquation aux missions maritimes par rapport aux missions terrestres :",
+          "source": "ObsDrones - Bulletin de veille n°8 - mars-avril 2025.pdf"
+        },
+        {
+          "sid": "4810157716_s1",
+          "text": "Endurance opérationnelle :",
+          "source": "0"
+        },
+        {
+          "sid": "4810157716_s2",
+          "text": "ORKA :",
+          "source": "0"
+        },
+        {
+          "sid": "4810157716_s3",
+          "text": "10 heures d'endurance totale, 8 heures à 100 miles nautiques",
+          "source": "0"
+        },
+        {
+          "sid": "4810157716_s4",
+          "text": "LM/MP sud-coréenne : 10 heures d'endurance (non spécifiée en termes de portée nautique)",
+          "source": "0"
+        },
+        {
+          "sid": "4810157716_s5",
+          "text": "Hellhound S3 : Pas de données d'endurance spécifiées",
+          "source": "ObsDrones - Bulletin de veille n°8 - mars-avril 2025.pdf"
+        },
+        {
+          "sid": "4810157716_s6",
+          "text": "Flexibilité des charges utiles :",
+          "source": "ObsDrones - Bulletin de veille n°8 - mars-avril 2025.pdf"
+        },
+        {
+          "sid": "4810157716_s7",
+          "text": "ORKA",
+          "source": "0"
+        },
+        {
+          "sid": "4810157716_s8",
+          "text": ": Prédisposition pour emport de 4+4 roquettes ou 1+1 petits missiles, capacité à transporter un radar, un senseur électro-optique et infrarouge, un désignateur laser et un relais de communication",
+          "source": "0"
+        },
+        {
+          "sid": "4810157716_s9",
+          "text": "LM/MP sud-coréenne :",
+          "source": "ObsDrones - Bulletin de veille n°8 - mars-avril 2025.pdf"
+        },
+        {
+          "sid": "4810157716_s10",
+          "text": "Capacité à intégrer différentes ogives et une capacité ATR (Aéronavale et Terrestre)",
+          "source": "ObsDrones - Bulletin de veille n°8 - mars-avril 2025.pdf"
+        },
+        {
+          "sid": "4810157716_s11",
+          "text": "Hellhound S3 : Flexibilité des charges utiles entre ogives cinétiques, capteurs ISR (Intelligence, Surveillance et Reconnaissance) et CU GE (Capteurs et Unités de Guerre Électronique) en moins de cinq minutes et sans outils",
+          "source": "0"
+        },
+        {
+          "sid": "4810157716_s12",
+          "text": "Adéquation aux missions maritimes par rapport aux missions terrestres :",
+          "source": "NP_rapport_parlementaire_drone.pdf"
+        },
+        {
+          "sid": "4810157716_s13",
+          "text": "ORKA",
+          "source": "0"
+        },
+        {
+          "sid": "4810157716_s14",
+          "text": "Conçu pour des missions terrestres et maritimes, avec des capacités de surveillance maritime et terrestre",
+          "source": "NP_rapport_parlementaire_drone.pdf"
+        },
+        {
+          "sid": "4810157716_s15",
+          "text": "LM/MP sud-coréenne :",
+          "source": "ObsDrones - Bulletin de veille n°8 - mars-avril 2025.pdf"
+        },
+        {
+          "sid": "4810157716_s16",
+          "text": "Conçue pour des missions de loiterance et de frappe à longue portée, avec une capacité ATR et la possibilité d'intégrer différentes ogives",
+          "source": "NP_rapport_parlementaire_drone.pdf"
+        },
+        {
+          "sid": "4810157716_s17",
+          "text": "Hellhound S3 :",
+          "source": "0"
+        },
+        {
+          "sid": "4810157716_s18",
+          "text": "Conçu comme un drone kamikaze pour des missions de frappe précise, non adapté aux missions de loiterance ou de surveillance",
+          "source": "0"
+        },
+        {
+          "sid": "4810157716_s19",
+          "text": "En conclusion, le drone ORKA est plus polyvalent et adapté aux missions terrestres et maritimes, avec une endurance et une flexibilité des charges utiles importantes.",
+          "source": "0"
+        },
+        {
+          "sid": "4810157716_s20",
+          "text": "La LM/MP sud-coréenne est plus orientée vers des missions de loiterance et de frappe à longue portée, avec une certaine polyvalence.",
+          "source": "0"
+        },
+        {
+          "sid": "4810157716_s21",
+          "text": "Le Hellhound S3, en tant que drone kamikaze, est conçu pour des missions de frappe précise et n'est pas adapté aux missions de loiterance ou de surveillance.",
+          "source": "0"
+        }
+      ]
+    },
+    {
+      "qid": "3825091850",
+      "question": "Comment l'écosystème industriel français des drones et munitions télé-opérées (MTO) se caractérise-t-il en termes :\n1. de fragilité structurelle et financière,\n2. de dépendance aux marchés publics pour le maintien en condition opérationnelle,\n3. de la feuille de route capacitaire (Pacte drones) ?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_name": "ObsDrones - Bulletin de veille n1 - Janvier Février 2024.pdf",
+          "page": 5,
+          "metadata": {}
+        },
+        {
+          "rank": 2,
+          "doc_name": "l17b2048-tvii_rapport-avis.pdf",
+          "page": 98,
+          "metadata": {}
+        }
+      ],
+      "answer_sentences": [
+        {
+          "sid": "3825091850_s0",
+          "text": "L'écosystème industriel français des drones et munitions télé-opérées (MTO) se caractérise par une fragilité structurelle et financière.",
+          "source": "l17b2048-tvii_rapport-avis.pdf"
+        },
+        {
+          "sid": "3825091850_s1",
+          "text": "L'industrie de la défense en général présente une structure financière plus fragile que d'autres secteurs économiques, avec des marges plus faibles et une moindre capacité à créer de la valeur.",
+          "source": "l17b2048-tvii_rapport-avis.pdf"
+        },
+        {
+          "sid": "3825091850_s2",
+          "text": "Les entreprises de l'industrie de la défense ont souvent un niveau d'endettement plus élevé et une tendance à la sous-capitalisation.",
+          "source": "l17b2048-tvii_rapport-avis.pdf"
+        },
+        {
+          "sid": "3825091850_s3",
+          "text": "Elles sont engagées dans des cycles de production plus longs que les autres secteurs et dépendent fortement de la commande publique.",
+          "source": "0"
+        },
+        {
+          "sid": "3825091850_s4",
+          "text": "En termes de dépendance aux marchés publics pour le maintien en condition opérationnelle, l'industrie de la défense, et en particulier l'écosystème des drones et des MTO, est fortement dépendante de la commande publique.",
+          "source": "l17b2048-tvii_rapport-avis.pdf"
+        },
+        {
+          "sid": "3825091850_s5",
+          "text": "Cette dépendance est due à la nature des cycles de production longs et à la nature des marchés publics qui sont les principaux clients de cette industrie.",
+          "source": "0"
+        },
+        {
+          "sid": "3825091850_s6",
+          "text": "Concernant la feuille de route capacitaire (Pacte drones aériens de défense), le GICAT et l'ADIF ont publié un rapport co-rédigé qui a abouti à ce pacte.",
+          "source": "l17b2048-tvii_rapport-avis.pdf"
+        },
+        {
+          "sid": "3825091850_s7",
+          "text": "Ce rapport, qui a été repris par l'administration, établit une proposition de feuille de route technologique, industrielle et capacitaire centrée sur les drones aériens et les munitions télé-opérées (MTO) de moins de 150 kg destinés à l'armée de Terre.",
+          "source": "0"
+        }
+      ]
+    },
+    {
+      "qid": "0704160644",
+      "question": "Comment les systèmes de drones Spyranger, Aliac et Eurodrone, mentionnés dans le cadre de la modernisation des capacités militaires françaises, se comparent-ils en termes de rôles opérationnels, de calendriers de déploiement et d’importance stratégique pour leurs domaines respectifs (armée de terre, marine nationale et défense européenne conjointe) ? Quels défis les retards dans leur introduction posent-ils pour les capacités tactiques et stratégiques de la France en matière de drones ?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_name": "r20-7111.pdf",
+          "page": 50,
+          "metadata": {}
+        },
+        {
+          "rank": 2,
+          "doc_name": "20130208-np-cicde-dia-3-1-1a-alia.pdf",
+          "page": 49,
+          "metadata": {}
+        }
+      ],
+      "answer_sentences": [
+        {
+          "sid": "0704160644_s0",
+          "text": "Les systèmes de drones Spyranger, Aliac et Eurodrone jouent des rôles opérationnels distincts et ont des calendriers de déploiement différents, ce qui les rend importants pour leurs domaines respectifs.",
+          "source": "r20-7111.pdf"
+        },
+        {
+          "sid": "0704160644_s1",
+          "text": "Le drone Spyranger est destiné à la modernisation de la capacité de renseignement de l'armée de terre.",
+          "source": "r20-7111.pdf"
+        },
+        {
+          "sid": "0704160644_s2",
+          "text": "Il a commencé à être déployé en 2021, avec près de la moitié de sa capacité reçue.",
+          "source": "0"
+        },
+        {
+          "sid": "0704160644_s3",
+          "text": "Cependant, le segment des drones tactiques, dont le drone SDT Patroller, a rencontré des problèmes de sécurité et de livraison retardée, ce qui a laissé l'armée de terre sans capacités dans ce segment.",
+          "source": "r20-7111.pdf"
+        },
+        {
+          "sid": "0704160644_s4",
+          "text": "Le drone Aliac est prévu pour équiper les bâtiments de la Marine de second rang et est en cours de déploiement.",
+          "source": "r20-7111.pdf"
+        },
+        {
+          "sid": "0704160644_s5",
+          "text": "Cependant, le renouvellement de la capacité de guerre des mines (SLAMF) et le lancement du programme CHOF de la Marine nationale sont reportés, ce qui affecte la modernisation de la marine en termes de drones tactiques.",
+          "source": "20130208-np-cicde-dia-3-1-1a-alia.pdf"
+        },
+        {
+          "sid": "0704160644_s6",
+          "text": "L'Eurodrone, un projet stratégique européen, est prévu pour remplacer les drones Reaper de la France et d'autres pays partenaires.",
+          "source": "20130208-np-cicde-dia-3-1-1a-alia.pdf"
+        },
+        {
+          "sid": "0704160644_s7",
+          "text": "Il est actuellement au stade préparatoire, avec la première livraison prévue pour 2028.",
+          "source": "0"
+        },
+        {
+          "sid": "0704160644_s8",
+          "text": "Cependant, les retards accumulés pourraient rendre ses performances obsolètes au moment de sa livraison.",
+          "source": "0"
+        },
+        {
+          "sid": "0704160644_s9",
+          "text": "Les retards dans l'introduction de ces systèmes de drones posent des défis significatifs pour les capacités tactiques et stratégiques de la France.",
+          "source": "0"
+        },
+        {
+          "sid": "0704160644_s10",
+          "text": "Ils peuvent limiter la capacité de la France à répondre efficacement aux menaces actuelles et futures, et peuvent également compromettre la coopération stratégique européenne dans le domaine des drones.",
+          "source": "20130208-np-cicde-dia-3-1-1a-alia.pdf"
+        }
+      ]
+    },
+    {
+      "qid": "7037687123",
+      "question": "Analysez le drone VSR 700 (programme SDAM, France) en termes : 1. d’autonomie opérationnelle, 2. de résilience face à la guerre électronique (EW), 3. d’adéquation aux missions maritimes, en s’appuyant uniquement sur ses caractéristiques techniques et les défis d’intégration mentionnés ?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_name": "2021_rapport_senat_r20-7111.pdf",
+          "page": 16,
+          "metadata": {}
+        },
+        {
+          "rank": 2,
+          "doc_name": "ObsDrones - Bulletin de veille n7 - janvier-février 2025.pdf",
+          "page": 13,
+          "metadata": {}
+        }
+      ],
+      "answer_sentences": [
+        {
+          "sid": "7037687123_s0",
+          "text": "Le drone VSR 700 (programme SDAM, France) présente plusieurs caractéristiques techniques qui pourraient l'adapter aux missions maritimes, mais il n'est pas explicitement mentionné de données sur son autonomie opérationnelle, sa résilience face à la guerre électronique (EW) ou son adéquation aux missions maritimes.",
+          "source": "0"
+        },
+        {
+          "sid": "7037687123_s1",
+          "text": "Cependant, on peut faire quelques inférences basées sur les informations fournies :",
+          "source": "0"
+        },
+        {
+          "sid": "7037687123_s2",
+          "text": "Autonomie opérationnelle :",
+          "source": "0"
+        },
+        {
+          "sid": "7037687123_s3",
+          "text": "Le drone est conçu pour une utilisation en mer, ce qui suggère une certaine autonomie.",
+          "source": "r20-7111.pdf"
+        },
+        {
+          "sid": "7037687123_s4",
+          "text": "Cependant, aucune durée spécifique n'est donnée.",
+          "source": "r20-7111.pdf"
+        },
+        {
+          "sid": "7037687123_s5",
+          "text": "Il est noté que des études de levée de risques sont en cours pour intégrer une charge utile de guerre électronique, ce qui pourrait impliquer des considérations d'autonomie pour gérer ces systèmes.",
+          "source": "0"
+        },
+        {
+          "sid": "7037687123_s6",
+          "text": "Résilience face à la guerre électronique (EW) : Le drone est prévu pour être équipé d'une charge utile de guerre électronique, ce qui pourrait contribuer à sa résilience face aux attaques électroniques.",
+          "source": "0"
+        },
+        {
+          "sid": "7037687123_s7",
+          "text": "Cependant, il n'est pas explicitement mentionné qu'il est conçu pour résister spécifiquement à la guerre électronique.",
+          "source": "r20-7111.pdf"
+        },
+        {
+          "sid": "7037687123_s8",
+          "text": "Adéquation aux missions maritimes : Le drone est conçu pour une utilisation maritime, avec des performances optiques et acoustiques exceptionnelles (permettant de voir un homme à 3 kilomètres et de rester silencieux grâce à son moteur à l'arrière).",
+          "source": "r20-7111.pdf"
+        },
+        {
+          "sid": "7037687123_s9",
+          "text": "Il est également prévu d'intégrer un système de contrôle de vol souverain, ce qui pourrait améliorer son adéquation aux missions maritimes.",
+          "source": "0"
+        },
+        {
+          "sid": "7037687123_s10",
+          "text": "Cependant, aucune information spécifique sur l'adéquation à des missions maritimes particulières n'est donnée.",
+          "source": "0"
+        },
+        {
+          "sid": "7037687123_s11",
+          "text": "Il est important de noter que bien que le drone semble être conçu pour être efficace en mer, les informations spécifiques sur son autonomie, sa résilience face à la guerre électronique et son adéquation aux missions maritimes spécifiques ne sont pas fournies dans le passage.",
+          "source": "r20-7111.pdf"
+        }
+      ]
+    },
+    {
+      "qid": "9592813634",
+      "question": "Comment les drones marins, évoqués dans la stratégie française des fonds marins, pourraient-ils être intégrés pour renforcer la souveraineté et l'efficacité opérationnelle de la France dans les environnements maritimes, tout en tenant compte des contraintes réglementaires et technologiques actuelles ?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_name": "116_4_filiere-hp_dronisation_web_0.pdf",
+          "page": 17,
+          "metadata": {}
+        },
+        {
+          "rank": 2,
+          "doc_name": "r20-7111.pdf",
+          "page": 40,
+          "metadata": {}
+        }
+      ],
+      "answer_sentences": [
+        {
+          "sid": "9592813634_s0",
+          "text": "Les drones marins pourraient être intégrés pour renforcer la souveraineté et l'efficacité opérationnelle de la France dans les environnements maritimes de plusieurs manières, tout en tenant compte des contraintes réglementaires et technologiques actuelles :",
+          "source": "116_4_filiere-hp_dronisation_web_0.pdf"
+        },
+        {
+          "sid": "9592813634_s1",
+          "text": "Ils pourraient jouer un rôle décisif dans la cartographie des fonds marins, la surveillance des infrastructures sous-marines, la conduite d'opérations ou de démonstrations in situ, comme mentionné dans le passage.",
+          "source": "0"
+        },
+        {
+          "sid": "9592813634_s2",
+          "text": "Ils pourraient contribuer à la surveillance de l'environnement, en particulier dans les aires marines protégées, qui devraient atteindre 30 % des eaux nationales en 2030 selon la Stratégie nationale pour les aires protégées 2030.",
+          "source": "0"
+        },
+        {
+          "sid": "9592813634_s3",
+          "text": "Ils pourraient être utilisés pour la maintenance des ouvrages éoliens en mer, en s'appuyant sur la nouvelle Programmation pluriannuelle de l'énergie qui fixe des objectifs pour l'éolien en mer.",
+          "source": "116_4_filiere-hp_dronisation_web_0.pdf"
+        },
+        {
+          "sid": "9592813634_s4",
+          "text": "Ils pourraient renforcer la capacité de la France à maîtriser ses fonds marins, comme indiqué dans la stratégie ministérielle de la Marine de février 2022, en particulier dans les régions comme la Bretagne qui ont une forte capacité à fédérer les acteurs.",
+          "source": "0"
+        },
+        {
+          "sid": "9592813634_s5",
+          "text": "Ils pourraient être utilisés pour la dronisation maritime, notamment pour la cybersécurité, et pour le renouvellement de la flotte hydrographique et océanographique.",
+          "source": "0"
+        },
+        {
+          "sid": "9592813634_s6",
+          "text": "Ils pourraient être développés pour l'armement des drones tactiques, comme le SDT Patroller, pour répondre aux besoins des forces armées et assurer l'exportabilité face à la concurrence internationale.",
+          "source": "0"
+        },
+        {
+          "sid": "9592813634_s7",
+          "text": "Cependant, il est important de noter que l'intégration de ces drones doit se faire en tenant compte des contraintes réglementaires et technologiques, notamment en termes de détection et de neutralisation des drones ennemis, comme souligné dans la partie sur la lutte anti-drones de l'Armée de terre.",
+          "source": "r20-7111.pdf"
+        }
+      ]
+    },
+    {
+      "qid": "7666347871",
+      "question": "Quelles sont les différences en termes d’endurance opérationnelle, de capacité d’emport et de cas d’usage principaux entre le Thales Spy’Ranger (SMDR), le GJ-11 (Xuanlong) chinois et l’Airbus Flexrotor ? Parmi ces drones, lequel serait le plus adapté à une mission de surveillance maritime de longue durée nécessitant un emport interne de charge utile et une signature radar minimale ?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_name": "l15b4320_rapport-information.pdf",
+          "page": 26,
+          "metadata": {}
+        },
+        {
+          "rank": 2,
+          "doc_name": "20260108_NP_Obsdrones_Bulletin-de-veille-n12_0.pdf",
+          "page": 5,
+          "metadata": {}
+        }
+      ],
+      "answer_sentences": [
+        {
+          "sid": "7666347871_s0",
+          "text": "Les différences en termes d'endurance opérationnelle, de capacité d'emport et de cas d'usage principaux entre le Thales Spy'Ranger (SMDR), le GJ-11 (Xuanlong) chinois et l'Airbus Flexrotor sont les suivantes :",
+          "source": "0"
+        },
+        {
+          "sid": "7666347871_s1",
+          "text": "Thales Spy'",
+          "source": "0"
+        },
+        {
+          "sid": "7666347871_s2",
+          "text": "Ranger (SMDR) :",
+          "source": "0"
+        },
+        {
+          "sid": "7666347871_s3",
+          "text": "Endurance :",
+          "source": "0"
+        },
+        {
+          "sid": "7666347871_s4",
+          "text": "Non spécifiée dans le passage, mais il s'agit de mini-drones avec un poids inférieur à 25 kg.",
+          "source": "0"
+        },
+        {
+          "sid": "7666347871_s5",
+          "text": "Capacité d'emport : Non spécifiée, probablement faible en raison de leur petite taille.",
+          "source": "0"
+        },
+        {
+          "sid": "7666347871_s6",
+          "text": "Cas d'usage : Utilisé pour la surveillance maritime et la protection des navires, notamment par la marine nationale.",
+          "source": "l15b4320_rapport-information.pdf"
+        },
+        {
+          "sid": "7666347871_s7",
+          "text": "GJ-11 (Xuanlong)",
+          "source": "0"
+        },
+        {
+          "sid": "7666347871_s8",
+          "text": "chinois :",
+          "source": "0"
+        },
+        {
+          "sid": "7666347871_s9",
+          "text": "Endurance : 4 à 6 heures.",
+          "source": "0"
+        },
+        {
+          "sid": "7666347871_s10",
+          "text": "Capacité d'emport :",
+          "source": "0"
+        },
+        {
+          "sid": "7666347871_s11",
+          "text": "De 4 à 6 munitions peuvent être contenues dans les deux soutes internes.",
+          "source": "l15b4320_rapport-information.pdf"
+        },
+        {
+          "sid": "7666347871_s12",
+          "text": "Cas d'usage :",
+          "source": "0"
+        },
+        {
+          "sid": "7666347871_s13",
+          "text": "Utilisé pour des missions de frappe et de surveillance, potentiellement en couple avec des chasseurs.",
+          "source": "20260108_NP_Obsdrones_Bulletin-de-veille-n12_0.pdf"
+        },
+        {
+          "sid": "7666347871_s14",
+          "text": "Airbus Flexrotor :",
+          "source": "0"
+        },
+        {
+          "sid": "7666347871_s15",
+          "text": "Endurance : 10 heures en configuration EMSA.",
+          "source": "0"
+        },
+        {
+          "sid": "7666347871_s16",
+          "text": "Capacité d'emport : MTOW de 25 kg, permettant un emport interne de charge utile.",
+          "source": "0"
+        },
+        {
+          "sid": "7666347871_s17",
+          "text": "Cas d'usage :",
+          "source": "0"
+        },
+        {
+          "sid": "7666347871_s18",
+          "text": "Utilisé pour des missions de surveillance maritime et de gestion des côtes, notamment par les garde-côtes européens.",
+          "source": "0"
+        },
+        {
+          "sid": "7666347871_s19",
+          "text": "Parmi ces drones, le Thales Spy'",
+          "source": "0"
+        },
+        {
+          "sid": "7666347871_s20",
+          "text": "Ranger (SMDR) serait le plus adapté à une mission de surveillance maritime de longue durée nécessitant un emport interne de charge utile et une signature radar minimale.",
+          "source": "0"
+        },
+        {
+          "sid": "7666347871_s21",
+          "text": "Bien que son endurance et sa capacité d'emport ne soient pas spécifiés, il s'agit de mini-drones conçus pour une utilisation maritime, ce qui correspond au besoin de la mission.",
+          "source": "0"
+        },
+        {
+          "sid": "7666347871_s22",
+          "text": "De plus, étant donné leur petite taille et leur poids, ils offrent probablement une signature radar minimale.",
+          "source": "0"
+        }
+      ]
+    },
+    {
+      "qid": "0051387704",
+      "question": "Comment les systèmes MQ-9 Reaper et SDT Patroller se comparent-ils en termes de rôles opérationnels dans le cadre des missions militaires françaises, d'adaptabilité face aux menaces évolutives, notamment les drones autonomes ou en essaim, et d'intégration dans la stratégie militaire multi-domaines (M2MC) de la France, en particulier pour contrer les menaces asymétriques dans des environnements comme le Sahel ou les zones urbaines ?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_name": "l15b4320_rapport-information.pdf",
+          "page": 25,
+          "metadata": {}
+        },
+        {
+          "rank": 2,
+          "doc_name": "r20-7111.pdf",
+          "page": 44,
+          "metadata": {}
+        }
+      ],
+      "answer_sentences": [
+        {
+          "sid": "0051387704_s0",
+          "text": "Les systèmes MQ-9",
+          "source": "r20-7111.pdf"
+        },
+        {
+          "sid": "0051387704_s1",
+          "text": "Reaper et SDT",
+          "source": "0"
+        },
+        {
+          "sid": "0051387704_s2",
+          "text": "Patroller présentent des différences notables en termes de rôles opérationnels, d'adaptabilité face aux menaces évolutives et d'intégration dans la stratégie militaire multi-domaines (M2MC) de la France.",
+          "source": "r20-7111.pdf"
+        },
+        {
+          "sid": "0051387704_s3",
+          "text": "En termes de rôles opérationnels, le MQ-9 Reaper est un drone MALE (Medium Altitude Long Endurance) capable de couvrir un vaste théâtre d'opérations, comme c'est le cas en opérations au Sahel.",
+          "source": "r20-7111.pdf"
+        },
+        {
+          "sid": "0051387704_s4",
+          "text": "Il est armé et peut effectuer des frappes aériennes, contribuant à la lutte contre les groupes armés terroristes.",
+          "source": "l15b4320_rapport-information.pdf"
+        },
+        {
+          "sid": "0051387704_s5",
+          "text": "D'autre part, le SDT",
+          "source": "r20-7111.pdf"
+        },
+        {
+          "sid": "0051387704_s6",
+          "text": "Patroller est un drone tactique de plus petite taille, plus adapté à la manœuvre d'un groupement tactique ou aux opérations navales, ce qui le distingue par sa flexibilité et sa capacité à opérer dans des environnements plus restreints.",
+          "source": "r20-7111.pdf"
+        },
+        {
+          "sid": "0051387704_s7",
+          "text": "En ce qui concerne l'adaptabilité face aux menaces évolutives, notamment les drones autonomes ou en essaim, le passage 2 souligne l'importance de développer des systèmes capables de traiter une large gamme de menaces aériennes, y compris les drones autonomes et en essaim.",
+          "source": "r20-7111.pdf"
+        },
+        {
+          "sid": "0051387704_s8",
+          "text": "Cependant, il n'est pas explicitement mentionné dans le texte comment le Reaper ou le Patroller se comparent spécifiquement en termes d'adaptabilité à ces menaces.",
+          "source": "r20-7111.pdf"
+        },
+        {
+          "sid": "0051387704_s9",
+          "text": "Le Reaper, étant un drone déjà opérationnel, pourrait avoir une certaine avance en termes d'expérience et de développement de capacités, tandis que le Patroller, en cours de développement, pourrait bénéficier de technologies plus récentes.",
+          "source": "l15b4320_rapport-information.pdf"
+        },
+        {
+          "sid": "0051387704_s10",
+          "text": "Enfin, pour l'intégration dans la stratégie militaire multi-domaines (M2MC) de la France, le Reaper, avec sa capacité à opérer à grande échelle et à effectuer des frappes aériennes, joue un rôle crucial dans la lutte contre les menaces asymétriques dans des zones comme le Sahel.",
+          "source": "l15b4320_rapport-information.pdf"
+        },
+        {
+          "sid": "0051387704_s11",
+          "text": "Le SDT Patroller, en tant que drone tactique, est plus adapté aux opérations en zone urbaine et aux missions de protection d'emprises, contribuant ainsi à la diversité des capacités de la force aérienne française dans le cadre de la M2MC.",
+          "source": "r20-7111.pdf"
+        },
+        {
+          "sid": "0051387704_s12",
+          "text": "Il convient de noter que le texte ne fournit pas de comparaison directe entre le Reaper et le Patroller en termes d'intégration dans la stratégie M2MC, mais il établit leurs rôles respectifs dans différents domaines opérationnels.",
+          "source": "r20-7111.pdf"
+        }
+      ]
+    },
+    {
+      "qid": "3704562889",
+      "question": "Comment les drones T150B (BAe Systems, Royaume-Uni), Akinci (Baykar Technologies, Turquie) et Shahed (Iran) se comparent-ils en termes d’autonomie opérationnelle, de capacité d’emport et d’adéquation aux opérations militaires multi-domaines (par exemple, renseignement, surveillance et reconnaissance – ISR –, logistique ou engagement air-air), sur la base de leurs caractéristiques techniques et de leurs cas d’usage démontrés ?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_name": "XPONENTIAL 2023 _ Ministère des Armées et des Anciens combattants.pdf",
+          "page": 6,
+          "metadata": {}
+        },
+        {
+          "rank": 2,
+          "doc_name": "Obs_Drone_Bulletin de veille d'actualité - Janvier 2026.pdf",
+          "page": 12,
+          "metadata": {}
+        }
+      ],
+      "answer_sentences": [
+        {
+          "sid": "3704562889_s0",
+          "text": "Les drones T150B (BAe Systems, Royaume-Uni), Akinci (Baykar Technologies, Turquie) et Shahed (Iran) présentent des caractéristiques techniques et des cas d'usage différents qui influencent leur adéquation aux opérations militaires multi-domaines.",
+          "source": "Obs_Drone_Bulletin de veille d'actualité - Janvier 2026.pdf"
+        },
+        {
+          "sid": "3704562889_s1",
+          "text": "En termes d'autonomie opérationnelle, le T150B est capable de voler pendant environ 4 heures, tandis que l'Akinci n'a pas de données spécifiques mentionnées dans le passage.",
+          "source": "XPONENTIAL 2023 _ Ministère des Armées et des Anciens combattants.pdf"
+        },
+        {
+          "sid": "3704562889_s2",
+          "text": "Le Shahed, quant à lui, n'a pas non plus de données d'autonomie précises, mais il est connu pour être un drone de combat avec une autonomie supérieure à 24 heures selon d'autres sources.",
+          "source": "0"
+        },
+        {
+          "sid": "3704562889_s3",
+          "text": "En ce qui concerne la capacité d'emport, le T150B peut transporter une charge utile de 81 mm de mortier, des trépieds, des plaques de base et des boîtes de munitions, ainsi que des mitrailleuses polyvalentes et des trépieds, ce qui montre une capacité d'emport significative pour des missions logistiques et de soutien.",
+          "source": "0"
+        },
+        {
+          "sid": "3704562889_s4",
+          "text": "L'Akinci, quant à lui, a démontré une capacité à transporter des munitions Eren pour des tirs air-air, indiquant une capacité d'emport pour des missions de combat.",
+          "source": "0"
+        },
+        {
+          "sid": "3704562889_s5",
+          "text": "Le Shahed peut accueillir une charge utile de presque 5 kg, principalement composée d'une charge optronique, ce qui est plus limité que les capacités du T150B et de l'Akinci.",
+          "source": "0"
+        },
+        {
+          "sid": "3704562889_s6",
+          "text": "En termes d'adéquation aux opérations militaires multi-domaines, le T150B a été utilisé pour des missions logistiques, de soutien médical et de transport de matériel, ce qui le rend adéquat pour des opérations en conditions arctiques et multi-domaines.",
+          "source": "0"
+        },
+        {
+          "sid": "3704562889_s7",
+          "text": "L'Akinci,",
+          "source": "0"
+        },
+        {
+          "sid": "3704562889_s8",
+          "text": "avec sa capacité à effectuer des tirs air-air, est adapté aux opérations de combat aérien et de lutte anti-UAV.",
+          "source": "XPONENTIAL 2023 _ Ministère des Armées et des Anciens combattants.pdf"
+        },
+        {
+          "sid": "3704562889_s9",
+          "text": "Le Shahed, bien que moins détaillé dans le passage, est connu pour être utilisé dans des missions de renseignement, de surveillance et de reconnaissance (ISR) et pour des opérations de combat.",
+          "source": "Obs_Drone_Bulletin de veille d'actualité - Janvier 2026.pdf"
+        },
+        {
+          "sid": "3704562889_s10",
+          "text": "En résumé, le T150B est adapté aux opérations logistiques et de soutien, l'Akinci aux opérations de combat aérien, et le Shahed aux missions de renseignement et de combat.",
+          "source": "Obs_Drone_Bulletin de veille d'actualité - Janvier 2026.pdf"
+        }
+      ]
+    },
+    {
+      "qid": "8863412580",
+      "question": "Comment les rôles opérationnels et les capacités de défense anti-drones démontrés lors de l’exercice Wildfire 25.2 se comparent-ils aux exigences de surveillance tactique et de multi-mission du drone SDAM ?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_name": "Wildfire 25.2 _ les unités de la Marine nationale face à la menace drone _ Ministère des Armées et des Anciens combattants.pdf",
+          "page": 2,
+          "metadata": {}
+        },
+        {
+          "rank": 2,
+          "doc_name": "bem-48.pdf",
+          "page": 16,
+          "metadata": {}
+        }
+      ],
+      "answer_sentences": [
+        {
+          "sid": "8863412580_s0",
+          "text": "Les rôles opérationnels et les capacités de défense anti-drones démontrés lors de l'exercice Wildfire 25.2 et les exigences de surveillance tactique et de multi-mission du drone SDAM présentent des similitudes et des différences notables :",
+          "source": "Wildfire 25.2 _ les unités de la Marine nationale face à la menace drone _ Ministère des Armées et des Anciens combattants.pdf"
+        },
+        {
+          "sid": "8863412580_s1",
+          "text": "Rôles opérationnels :",
+          "source": "0"
+        },
+        {
+          "sid": "8863412580_s2",
+          "text": "Wildfire 25.2 :",
+          "source": "0"
+        },
+        {
+          "sid": "8863412580_s3",
+          "text": "Les unités de la Marine nationale ont utilisé divers moyens pour contrer les drones, y compris des radars, des brouilleurs, des débrouilleurs, des systèmes de détection de télécommande de drones et de neutralisation.",
+          "source": "0"
+        },
+        {
+          "sid": "8863412580_s4",
+          "text": "Cela s'aligne sur les rôles de sûreté et d'action du SDAM, qui sont conçus pour contribuer à la sûreté et à l'action en mer.",
+          "source": "bem-48.pdf"
+        },
+        {
+          "sid": "8863412580_s5",
+          "text": "SDAM :",
+          "source": "0"
+        },
+        {
+          "sid": "8863412580_s6",
+          "text": "Le drone SDAM est conçu pour jouer un rôle de sûreté et de surveillance maritime, ainsi que pour soutenir divers domaines de lutte en mer, en zone littorale et même au-dessus de la terre.",
+          "source": "bem-48.pdf"
+        },
+        {
+          "sid": "8863412580_s7",
+          "text": "Capacités de défense anti-drones :",
+          "source": "bem-48.pdf"
+        },
+        {
+          "sid": "8863412580_s8",
+          "text": "Wildfire 25.2 :",
+          "source": "0"
+        },
+        {
+          "sid": "8863412580_s9",
+          "text": "Les forces ont utilisé un large éventail d'armements, y compris des munitions téléopérées, des missiles, et des systèmes de détection avancés.",
+          "source": "Wildfire 25.2 _ les unités de la Marine nationale face à la menace drone _ Ministère des Armées et des Anciens combattants.pdf"
+        },
+        {
+          "sid": "8863412580_s10",
+          "text": "Cela correspond à la capacité du SDAM à délivrer des charges utiles de type EO/IR (imagerie optique/infrarouge) et un radar de surveillance maritime.",
+          "source": "Wildfire 25.2 _ les unités de la Marine nationale face à la menace drone _ Ministère des Armées et des Anciens combattants.pdf"
+        },
+        {
+          "sid": "8863412580_s11",
+          "text": "SDAM :",
+          "source": "0"
+        },
+        {
+          "sid": "8863412580_s12",
+          "text": "Le drone SDAM est conçu pour être capable de mettre en œuvre plusieurs capacités, notamment la détection, la classification, l'identification et la relocalisation de cibles, ainsi que la capacité de transfert de charges utiles.",
+          "source": "Wildfire 25.2 _ les unités de la Marine nationale face à la menace drone _ Ministère des Armées et des Anciens combattants.pdf"
+        },
+        {
+          "sid": "8863412580_s13",
+          "text": "Exigences de surveillance tactique :",
+          "source": "bem-48.pdf"
+        },
+        {
+          "sid": "8863412580_s14",
+          "text": "Wildfire 25.2 :",
+          "source": "0"
+        },
+        {
+          "sid": "8863412580_s15",
+          "text": "L'exercice a mis en œuvre des scénarios réalistes et imprévus, mêlant drones aériens, de surface et sous-marins, pour tester la réactivité et l'agilité tactique des équipages.",
+          "source": "0"
+        },
+        {
+          "sid": "8863412580_s16",
+          "text": "Cela correspond à la capacité du SDAM à tenir une zone de surveillance maritime étendue (jusqu'à 100 NM) et à suivre des cibles de façon discrète.",
+          "source": "0"
+        },
+        {
+          "sid": "8863412580_s17",
+          "text": "SDAM :",
+          "source": "0"
+        },
+        {
+          "sid": "8863412580_s18",
+          "text": "Le drone SDAM doit être capable de surveiller des zones étendues de mer et de suivre des cibles de façon discrète, jour et nuit, avec une quasi-permanence si plusieurs véhicules aériens sont embarqués.",
+          "source": "0"
+        },
+        {
+          "sid": "8863412580_s19",
+          "text": "Multi-mission :",
+          "source": "0"
+        },
+        {
+          "sid": "8863412580_s20",
+          "text": "Wildfire 25.2 :",
+          "source": "0"
+        },
+        {
+          "sid": "8863412580_s21",
+          "text": "L'exercice a impliqué une coordination entre différentes unités et forces, y compris l'armée de l'Air et de l'Espace, pour répondre à une menace coordonnée.",
+          "source": "bem-48.pdf"
+        },
+        {
+          "sid": "8863412580_s22",
+          "text": "Cela correspond à la capacité du SDAM à soutenir divers domaines de lutte en mer, en zone littorale et même au-dessus de la terre.",
+          "source": "Wildfire 25.2 _ les unités de la Marine nationale face à la menace drone _ Ministère des Armées et des Anciens combattants.pdf"
+        },
+        {
+          "sid": "8863412580_s23",
+          "text": "SDAM :",
+          "source": "0"
+        },
+        {
+          "sid": "8863412580_s24",
+          "text": "Le drone SDAM est conçu pour être polyvalent, capable de soutenir la sûreté, l'action et la maîtrise de l'information, en particulier par la capacité de relais de communication.",
+          "source": "bem-48.pdf"
+        },
+        {
+          "sid": "8863412580_s25",
+          "text": "En résumé, bien que les rôles et capacités démontrés lors de l'exercice Wildfire 2",
+          "source": "Wildfire 25.2 _ les unités de la Marine nationale face à la menace drone _ Ministère des Armées et des Anciens combattants.pdf"
+        }
+      ]
+    },
+    {
+      "qid": "4961748083",
+      "question": "Comment les capacités opérationnelles et les implications stratégiques du drone FPV ukrainien \"Queen of Hornets\", du drone kamikaze russe \"Geran-3\" et de l’UGV israélien ATeMM se comparent-elles en termes de potentiel d’influence sur les dynamiques d’escalade dans les conflits asymétriques modernes ?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_name": "ObsDrones - Bulletin de veille n6 - novembre-décembre 2024.pdf",
+          "page": 6,
+          "metadata": {}
+        },
+        {
+          "rank": 2,
+          "doc_name": "Rapport n°1_Conséquences et enseignements de la guerre en Ukraine pour la politique de défense américaine.pdf",
+          "page": 33,
+          "metadata": {}
+        }
+      ],
+      "answer_sentences": [
+        {
+          "sid": "4961748083_s0",
+          "text": "Les capacités opérationnelles et les implications stratégiques des drones",
+          "source": "0"
+        },
+        {
+          "sid": "4961748083_s1",
+          "text": "FPV ukrainien \"Queen of Hornets\", du drone kamikaze russe \"Geran-3\" et de l’UGV israélien ATeMM présentent des aspects qui peuvent influencer les dynamiques d’escalade dans les conflits asymétriques modernes de manière significative.",
+          "source": "Rapport n°1_Conséquences et enseignements de la guerre en Ukraine pour la politique de défense américaine.pdf"
+        },
+        {
+          "sid": "4961748083_s2",
+          "text": "Le drone FPV ukrainien \"Queen of Hornets\", armé d’un fusil d’assaut AK-74, montre une capacité opérationnelle innovante pour les forces ukrainiennes.",
+          "source": "ObsDrones - Bulletin de veille n6 - novembre-décembre 2024.pdf"
+        },
+        {
+          "sid": "4961748083_s3",
+          "text": "Cette solution permet une utilisation efficace d’armes légères sur des plateformes aériennes autonomes, ce qui peut augmenter la précision et la flexibilité des tirs.",
+          "source": "ObsDrones - Bulletin de veille n6 - novembre-décembre 2024.pdf"
+        },
+        {
+          "sid": "4961748083_s4",
+          "text": "Stratégiquement",
+          "source": "0"
+        },
+        {
+          "sid": "4961748083_s5",
+          "text": ", cela peut aider à réduire les pertes humaines et à augmenter la pression sur les forces russes, tout en limitant l’escalade vers des conflits plus directs.",
+          "source": "0"
+        },
+        {
+          "sid": "4961748083_s6",
+          "text": "Le drone kamikaze russe",
+          "source": "0"
+        },
+        {
+          "sid": "4961748083_s7",
+          "text": "\"Geran-3\" est une arme asymétrique qui peut être utilisée pour attaquer des cibles critiques avec un coût relativement faible.",
+          "source": "ObsDrones - Bulletin de veille n6 - novembre-décembre 2024.pdf"
+        },
+        {
+          "sid": "4961748083_s8",
+          "text": "Cette capacité peut dissuader les forces adverses de prendre des actions qui pourraient entraîner une escalade, car elles pourraient craindre des pertes significatives.",
+          "source": "0"
+        },
+        {
+          "sid": "4961748083_s9",
+          "text": "Cependant, l’utilisation de tels drones peut également encourager une escalade, car elles peuvent être perçues comme des menaces potentiellement mortelles pour des cibles civiles ou militaires importants.",
+          "source": "0"
+        },
+        {
+          "sid": "4961748083_s10",
+          "text": "L’UGV israélien ATeMM,",
+          "source": "ObsDrones - Bulletin de veille n6 - novembre-décembre 2024.pdf"
+        },
+        {
+          "sid": "4961748083_s11",
+          "text": "quant à lui",
+          "source": "0"
+        },
+        {
+          "sid": "4961748083_s12",
+          "text": ", est conçu pour réduire les risques pour les soldats en mission d’approvisionnement.",
+          "source": "0"
+        },
+        {
+          "sid": "4961748083_s13",
+          "text": "Bien que son rôle principal soit la logistique, son utilisation pourrait également influencer les dynamiques d’escalade en permettant des opérations plus sûres et plus efficaces.",
+          "source": "0"
+        },
+        {
+          "sid": "4961748083_s14",
+          "text": "Cela peut aider à maintenir la pression sur l’ennemi sans exposer directement des forces humaines, ce qui peut aider à contrôler l’escalade.",
+          "source": "Rapport n°1_Conséquences et enseignements de la guerre en Ukraine pour la politique de défense américaine.pdf"
+        },
+        {
+          "sid": "4961748083_s15",
+          "text": "En termes d’influence sur les dynamiques d’escalade, ces technologies peuvent jouer un rôle crucial.",
+          "source": "Rapport n°1_Conséquences et enseignements de la guerre en Ukraine pour la politique de défense américaine.pdf"
+        },
+        {
+          "sid": "4961748083_s16",
+          "text": "Elles permettent de maintenir une pression sur l’ennemi tout en minimisant les risques pour les forces humaines, ce qui peut aider à contrôler l’escalade.",
+          "source": "Rapport n°1_Conséquences et enseignements de la guerre en Ukraine pour la politique de défense américaine.pdf"
+        },
+        {
+          "sid": "4961748083_s17",
+          "text": "Cependant, leur utilisation peut également être interprétée comme une menace accrue, ce qui pourrait conduire à une escalade si l’ennemi perçoit ces technologies comme une menace majeure.",
+          "source": "0"
+        }
+      ]
+    },
+    {
+      "qid": "7648781153",
+      "question": "Comment les cas d’usage opérationnels et les capacités techniques des drones Bayraktar Kizilelma et TB3 UAV illustrent-ils l’évolution du rôle des drones dans les engagements militaires modernes, notamment en termes d’autonomie, de flexibilité des charges utiles et d’intégration dans des opérations multi-domaines ?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_name": "SEA AIR AND SPACE 2022 _ Ministère des Armées et des Anciens combattants.pdf",
+          "page": 15,
+          "metadata": {}
+        },
+        {
+          "rank": 2,
+          "doc_name": "20260108_NP_Obsdrones_Bulletin-de-veille-n12_0.pdf",
+          "page": 15,
+          "metadata": {}
+        }
+      ],
+      "answer_sentences": [
+        {
+          "sid": "7648781153_s0",
+          "text": "Les cas d'usage opérationnels et les capacités techniques des drones Bayraktar Kizilelma et TB3 UAV illustrent clairement l'évolution du rôle des drones dans les engagements militaires modernes en termes d'autonomie, de flexibilité des charges utiles et d'intégration dans des opérations multi-domaines de plusieurs façons :",
+          "source": "0"
+        },
+        {
+          "sid": "7648781153_s1",
+          "text": "Autonomie :",
+          "source": "0"
+        },
+        {
+          "sid": "7648781153_s2",
+          "text": "Les drones Bayraktar Kizilelma et TB3 UAV démontrent une autonomie significative.",
+          "source": "SEA AIR AND SPACE 2022 _ Ministère des Armées et des Anciens combattants.pdf"
+        },
+        {
+          "sid": "7648781153_s3",
+          "text": "Le Kizilelma a réussi à détruire un drone-cible avec un missile air-air longue portée, indiquant une autonomie suffisante pour maintenir une traque et un tir précis.",
+          "source": "0"
+        },
+        {
+          "sid": "7648781153_s4",
+          "text": "De plus, les prototypes PT3 et PT5 ont volé en formation rapprochée de manière autonome, ce qui est une avancée majeure en termes d'autonomie et de coordination entre drones.",
+          "source": "0"
+        },
+        {
+          "sid": "7648781153_s5",
+          "text": "Flexibilité des charges utiles :",
+          "source": "0"
+        },
+        {
+          "sid": "7648781153_s6",
+          "text": "Le TB3 a été utilisé pour une attaque coordonnée, montre la flexibilité des charges utiles des drones.",
+          "source": "0"
+        },
+        {
+          "sid": "7648781153_s7",
+          "text": "Il a également été utilisé pour des missions de surveillance et de reconnaissance, comme le drone Akinci qui filmait la scène de l'attaque.",
+          "source": "0"
+        },
+        {
+          "sid": "7648781153_s8",
+          "text": "De plus, le Kizilelma a été utilisé pour des missions de combat, démontrant sa capacité à porter des armes et à effectuer des tirs air-air.",
+          "source": "0"
+        },
+        {
+          "sid": "7648781153_s9",
+          "text": "Intégration dans des opérations multi-domaines :",
+          "source": "SEA AIR AND SPACE 2022 _ Ministère des Armées et des Anciens combattants.pdf"
+        },
+        {
+          "sid": "7648781153_s10",
+          "text": "Les drones Bayraktar Kizilelma et TB3 UAV ont été intégrés dans des opérations multi-domaines, notamment en coordination avec des avions de combat habités.",
+          "source": "SEA AIR AND SPACE 2022 _ Ministère des Armées et des Anciens combattants.pdf"
+        },
+        {
+          "sid": "7648781153_s11",
+          "text": "L'exercice de la marine turque a montré l'intégration de drones embarqués (UxV) avec des navires, tandis que le test du Kizilelma a impliqué un avion-cible et un radar, illustrant l'intégration de drones dans des systèmes de combat plus larges.",
+          "source": "SEA AIR AND SPACE 2022 _ Ministère des Armées et des Anciens combattants.pdf"
+        },
+        {
+          "sid": "7648781153_s12",
+          "text": "Ces capacités techniques et cas d'usage opérationnels montrent que les drones modernes comme le Bayraktar Kizilelma et le TB3 UAV jouent un rôle de plus en plus crucial dans les engagements militaires modernes, offrant une autonomie accrue, une flexibilité des charges utiles et une intégration dans des opérations multi-domaines complexes.",
+          "source": "0"
+        }
+      ]
+    },
+    {
+      "qid": "8327947797",
+      "question": "Comment les adaptations des systèmes de drones par les forces militaires russes dans le cadre des opérations de contre-batterie et d’assaut tactique en Ukraine se comparent-elles aux capacités actuelles et futures de la France en matière de drones, notamment dans le cadre du programme « Drones de contact » et du « Pacte drones aériens de défense », en particulier sur les aspects suivants : l’utilisation de la technologie d’essaims de drones, la résilience face aux guerres électroniques (brouillage, etc.), et l’intégration opérationnelle de ces systèmes ?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_name": "Rapport n°1_Conséquences et enseignements de la guerre en Ukraine pour la politique de défense américaine.pdf",
+          "page": 51,
+          "metadata": {}
+        },
+        {
+          "rank": 2,
+          "doc_name": "l17b2048-tvii_rapport-avis.pdf",
+          "page": 95,
+          "metadata": {}
+        }
+      ],
+      "answer_sentences": [
+        {
+          "sid": "8327947797_s0",
+          "text": "Les adaptations des systèmes de drones par les forces militaires russes dans le cadre des opérations de contre-batterie et d’assaut tactique en Ukraine, notamment l’utilisation de drones comme recours systématique à la contre-batterie et l’aptitude à former et employer des détachements d’assaut efficaces, montrent une capacité d’adaptation et d’innovation.",
+          "source": "l17b2048-tvii_rapport-avis.pdf"
+        },
+        {
+          "sid": "8327947797_s1",
+          "text": "En comparaison, la France se prépare à développer ses capacités de drones avec le programme « Drones de contact ».",
+          "source": "0"
+        },
+        {
+          "sid": "8327947797_s2",
+          "text": "Ce programme prévoit des travaux d’innovation sur un démonstrateur essaims de drones et un passage à l’échelle dans le cadre du programme à effet majeur «",
+          "source": "0"
+        },
+        {
+          "sid": "8327947797_s3",
+          "text": "Drones de contact »",
+          "source": "0"
+        },
+        {
+          "sid": "8327947797_s4",
+          "text": "Cependant, les capacités actuelles de la France en matière de drones ne sont pas explicitement décrites dans le passage fourni.",
+          "source": "l17b2048-tvii_rapport-avis.pdf"
+        },
+        {
+          "sid": "8327947797_s5",
+          "text": "Concernant la résilience face aux guerres électroniques, le passage ne mentionne pas spécifiquement les capacités de résistance au brouillage des drones russes.",
+          "source": "l17b2048-tvii_rapport-avis.pdf"
+        },
+        {
+          "sid": "8327947797_s6",
+          "text": "Cependant, le programme français prévoit l’industrialisation d’équipements résistants au brouillage et d’algorithmes d’essaims intelligents, ce qui suggère une intention de développer des capacités de résilience.",
+          "source": "l17b2048-tvii_rapport-avis.pdf"
+        },
+        {
+          "sid": "8327947797_s7",
+          "text": "Enfin",
+          "source": "0"
+        },
+        {
+          "sid": "8327947797_s8",
+          "text": "sur l’intégration opérationnelle, le programme français prévoit des expérimentations des solutions sur étagère dans les forces et dans les centres d’essais DGA, ainsi que la montée en maturité des briques technologiques habilitantes pour les essaims",
+          "source": "0"
+        },
+        {
+          "sid": "8327947797_s9",
+          "text": "De plus, le « Pacte drones aériens de défense » vise à trouver des solutions adaptées et innovantes, ce qui suggère une intention d’intégrer ces systèmes de manière opérationnelle.",
+          "source": "0"
+        },
+        {
+          "sid": "8327947797_s10",
+          "text": "En résumé, bien que les détails spécifiques ne soient pas donnés, les capacités de drones russes montrent une capacité d’adaptation et d’innovation, tandis que la France prépare ses capacités de drones avec des intentions similaires, notamment en termes d’essaims de drones, de résistance au brouillage et d’intégration opérationnelle.",
+          "source": "l17b2048-tvii_rapport-avis.pdf"
+        }
+      ]
+    },
+    {
+      "qid": "9401391412",
+      "question": "Quelles sont les distinctions entre les drones tactiques (Classe II), les drones MALE (Moyenne Altitude Longue Endurance) et les drones d’attaque (UCAS) en matière de portée opérationnelle, d’infrastructures nécessaires à leur déploiement, et de capacités d’intégration dans un environnement de combat moderne ? Cette analyse doit également prendre en compte :\n- les contraintes réglementaires liées à leur insertion dans le trafic aérien civil,\n- leur rôle dans la coordination des effets aux niveaux stratégique, opératif et tactique,\n- ainsi que leur complémentarité opérationnelle dans un cadre militaire intégré.",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_name": "20120606-NP-CICDE-RDIA-2012-010-ESDA-2012_future-DIA-3.3.8.pdf",
+          "page": 18,
+          "metadata": {}
+        },
+        {
+          "rank": 2,
+          "doc_name": "l15b4320_rapport-information.pdf",
+          "page": 46,
+          "metadata": {}
+        }
+      ],
+      "answer_sentences": [
+        {
+          "sid": "9401391412_s0",
+          "text": "Les drones tactiques (Classe II) sont principalement conçus pour des missions de renseignement et d'acquisition de cibles sur une zone d'étendue limitée.",
+          "source": "20120606-NP-CICDE-RDIA-2012-010-ESDA-2012_future-DIA-3.3.8.pdf"
+        },
+        {
+          "sid": "9401391412_s1",
+          "text": "Ils utilisent des liaisons LOS (Line of Sight) avec une portée pratique de 100 à 150 kilomètres selon la hauteur de vol.",
+          "source": "l15b4320_rapport-information.pdf"
+        },
+        {
+          "sid": "9401391412_s2",
+          "text": "Ils nécessitent généralement des modes de lancement et de récupération ne nécessitant pas d'infrastructures fixes, comme des drones VTOL (",
+          "source": "l15b4320_rapport-information.pdf"
+        },
+        {
+          "sid": "9401391412_s3",
+          "text": "Vertical Take",
+          "source": "0"
+        },
+        {
+          "sid": "9401391412_s4",
+          "text": "Off and Landing) ou des lancements par catapulte.",
+          "source": "l15b4320_rapport-information.pdf"
+        },
+        {
+          "sid": "9401391412_s5",
+          "text": "Les drones MALE (Moyenne Altitude Longue Endurance) de Classe III sont caractérisés par une taille plus importante et une motorisation plus puissante, leur permettant une polyvalence pour exécuter un large spectre de missions.",
+          "source": "l15b4320_rapport-information.pdf"
+        },
+        {
+          "sid": "9401391412_s6",
+          "text": "Ils peuvent couvrir des zones très étendues au sol (de 500 à 1000 km²) et évoluent à très haute altitude avec une grande endurance.",
+          "source": "l15b4320_rapport-information.pdf"
+        },
+        {
+          "sid": "9401391412_s7",
+          "text": "Ils nécessitent généralement des infrastructures aéroportuaires fixes pour leur déploiement.",
+          "source": "l15b4320_rapport-information.pdf"
+        },
+        {
+          "sid": "9401391412_s8",
+          "text": "Les drones d'attaque (UCAS) sont conçus pour participer à des missions offensives ou défensives, délivrant de l'armement dans un environnement non permissif.",
+          "source": "l15b4320_rapport-information.pdf"
+        },
+        {
+          "sid": "9401391412_s9",
+          "text": "Ils nécessitent des capacités structurantes telles que la furtivité, la vitesse, la manœuvrabilité, l'autoprotection, la discrétion des communications, une automatisation poussée et une bonne capacité de survie en milieu hostile.",
+          "source": "l15b4320_rapport-information.pdf"
+        },
+        {
+          "sid": "9401391412_s10",
+          "text": "En termes de portée opérationnelle, les drones tactiques sont limités à une zone d'étendue limitée, les drones MALE peuvent couvrir des zones très étendues, et les drones d'attaque sont conçus pour des missions à haut niveau de risque dans des environnements défendus.",
+          "source": "l15b4320_rapport-information.pdf"
+        },
+        {
+          "sid": "9401391412_s11",
+          "text": "Pour l'insertion dans le trafic aérien civil, les drones MALE de l'armée de l'air peuvent évoluer sur le territoire national en circulant dans des zones ségréguées, activables sous faible préavis, attribués à la demande par la direction générale de l'aviation civile.",
+          "source": "l15b4320_rapport-information.pdf"
+        },
+        {
+          "sid": "9401391412_s12",
+          "text": "Cependant, leur déploiement reste circonscrit à l'entraînement et à la protection d'événements planifiés.",
+          "source": "l15b4320_rapport-information.pdf"
+        },
+        {
+          "sid": "9401391412_s13",
+          "text": "En termes de coordination des effets aux niveaux stratégique, opératif et tactique, les drones tactiques sont essentiels pour la reconnaissance et l'acquisition de cibles sur une zone limitée, les drones MALE peuvent soutenir l'ensemble des composantes déployées sur un théâtre et réaliser des actions de niveau opératif, stratégique ou tactique, tandis que les drones d'attaque sont conçus pour des missions à haut niveau de risque liées à l'acquisition de la supériorité aérienne, l'entrée en premier sur un théâtre ou la frappe dans la profondeur de dispositifs fortement défendus.",
+          "source": "0"
+        },
+        {
+          "sid": "9401391412_s14",
+          "text": "Enfin",
+          "source": "0"
+        },
+        {
+          "sid": "9401391412_s15",
+          "text": ", en termes de complémentarité opérationnelle, les drones tactiques, MALE et d'attaque peuvent travailler ensemble pour maximiser l'efficacité opérationnelle.",
+          "source": "l15b4320_rapport-information.pdf"
+        },
+        {
+          "sid": "9401391412_s16",
+          "text": "Les drones tactiques peuvent fournir des informations précieuses, les drones MALE peuvent soutenir l'ensemble des forces déployées, et les drones d'attaque peuvent frapper des cibles critiques.",
+          "source": "l15b4320_rapport-information.pdf"
+        }
+      ]
+    },
+    {
+      "qid": "2524299516",
+      "question": "Quelles sont les caractéristiques théoriques des futurs Systèmes d'Armes Létaux Autonomes (SALA), notamment en matière d'autonomie, de supervision humaine et de conformité au droit international humanitaire (DIH) ?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_name": "20180719-NP-CICDE-CEIA-3.0.2-IA-et-SYST.AUT-2018.pdf",
+          "page": 12,
+          "metadata": {}
+        },
+        {
+          "rank": 2,
+          "doc_name": "Les drones armés _ Ministère des Armées et des Anciens combattants.pdf",
+          "page": 7,
+          "metadata": {}
+        }
+      ],
+      "answer_sentences": [
+        {
+          "sid": "2524299516_s0",
+          "text": "Les caractéristiques théoriques des futurs Systèmes d'Armes Létaux Autonomes (SALA) sont les suivantes en matière d'autonomie, de supervision humaine et de conformité au droit international humanitaire (DIH) :",
+          "source": "0"
+        },
+        {
+          "sid": "2524299516_s1",
+          "text": "Les SALA doivent être pleinement autonomes, sans subordination humaine ni lien de contrôle ou de désactivation avec la chaîne de commandement militaire.",
+          "source": "20180719-NP-CICDE-CEIA-3.0.2-IA-et-SYST.AUT-2018.pdf"
+        },
+        {
+          "sid": "2524299516_s2",
+          "text": "Ils ne peuvent pas inclure de supervision humaine, en particulier durant les phases de sélection d'objectif et de conduite de tir, car cela les distingue des systèmes d'armes téléopérés et supervisés.",
+          "source": "20180719-NP-CICDE-CEIA-3.0.2-IA-et-SYST.AUT-2018.pdf"
+        },
+        {
+          "sid": "2524299516_s3",
+          "text": "Ils doivent être capables de s'adapter dans leur environnement terrestre, maritime ou aérien, et de désigner et neutraliser des cibles avec un effet létal sans aucune intervention ni validation humaine.",
+          "source": "0"
+        },
+        {
+          "sid": "2524299516_s4",
+          "text": "Ils devront probablement posséder des capacités d'auto-apprentissage non-supervisées pour s'adapter à des environnements non-prévisibles, compte tenu de la complexité et diversité des situations.",
+          "source": "0"
+        },
+        {
+          "sid": "2524299516_s5",
+          "text": "En termes de conformité au DIH, les SALA devront être conçus pour intégrer un système de valeurs permettant de respecter le droit international humanitaire, bien que la difficulté à concevoir des algorithmes capables de cela soit reconnue.",
+          "source": "0"
+        }
+      ]
+    },
+    {
+      "qid": "9040211084",
+      "question": "Comment intégrer les systèmes maritimes sans équipage testés lors de l’exercice REPMUS 24 (notamment les UAV, USV et UUV), le missile antinavire Kuzgun-KY déployé depuis un USV Marlin, et la base maritime autonome (\"île\"), dans une stratégie de défense navale cohérente pour la détection et la neutralisation de menaces sous-marines ?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_name": "Obsdrones - Bulletin-de-veille-n05-septembre-octobre.pdf",
+          "page": 11,
+          "metadata": {}
+        },
+        {
+          "rank": 2,
+          "doc_name": "20260108_NP_Obsdrones_Bulletin-de-veille-n12_0.pdf",
+          "page": 10,
+          "metadata": {}
+        }
+      ],
+      "answer_sentences": [
+        {
+          "sid": "9040211084_s0",
+          "text": "L'intégration des systèmes maritimes sans équipage testés lors de l'exercice REPMUS 24, tels que les UAV, USV et UUV, le missile antinavire Kuzgun-KY déployé depuis un USV Marlin, et la base maritime autonome (\"île\") dans une stratégie de défense navale cohérente pour la détection et la neutralisation de menaces sous-marines peut se faire de la manière suivante :",
+          "source": "Obsdrones - Bulletin-de-veille-n05-septembre-octobre.pdf"
+        },
+        {
+          "sid": "9040211084_s1",
+          "text": "Détection et Surveillance :",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s2",
+          "text": "UAV et USV :",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s3",
+          "text": "Ces systèmes peuvent être utilisés pour la surveillance et la détection des menaces sous-marines.",
+          "source": "20260108_NP_Obsdrones_Bulletin-de-veille-n12_0.pdf"
+        },
+        {
+          "sid": "9040211084_s4",
+          "text": "Ils peuvent couvrir de vastes zones et fournir une surveillance continue, permettant de détecter les menaces tôt et de manière efficace.",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s5",
+          "text": "UUV :",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s6",
+          "text": "Les UUV peuvent être déployés pour des missions de surveillance sous-marine et de reconnaissance.",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s7",
+          "text": "Ils peuvent rester immergés pendant de longues périodes, ce qui les rend particulièrement utiles pour la surveillance à long terme.",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s8",
+          "text": "Neutralisation des Menaces :",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s9",
+          "text": "Missile Kuzgun-KY :",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s10",
+          "text": "Ce missile antinavire peut être utilisé pour neutraliser des menaces sous-marines, notamment des sous-marins ennemis.",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s11",
+          "text": "Son installation sur un USV Marlin permet une flexibilité de déplacement et une réactivité accrue.",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s12",
+          "text": "UUV :",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s13",
+          "text": "Les UUV peuvent être équipés d'explosifs ou de systèmes de neutralisation pour attaquer directement les menaces sous-marines.",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s14",
+          "text": "Ils peuvent également être utilisés pour déminage et neutralisation de mines sous-marines.",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s15",
+          "text": "Base Maritime",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s16",
+          "text": "Autonome (",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s17",
+          "text": "\"Île\"",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s18",
+          "text": "Soutien Logistique : La base maritime autonome peut fournir un soutien logistique continu aux systèmes sans équipage, permettant de maintenir une présence maritime constante.",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s19",
+          "text": "Coordination et Commandement : Elle peut servir de centre de commandement et de coordination pour les opérations des systèmes sans équipage, facilitant la planification et la gestion des opérations complexes.",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s20",
+          "text": "Interopérabilité et Intégration :",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s21",
+          "text": "Systèmes Intégrés :",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s22",
+          "text": "L'interopérabilité entre les UAV, USV, UUV, le missile Kuzgun-KY et la base maritime autonome peut être améliorée grâce à des systèmes de communication avancés et des plateformes de gestion de la mission.",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s23",
+          "text": "Cela permet une coordination efficace et une réactivité accrue.",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s24",
+          "text": "Systèmes de Commande et Contrôle :",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s25",
+          "text": "Des systèmes de commandement et de contrôle centralisés peuvent être mis en place pour gérer les opérations des différents systèmes sans équipage, facilitant la planification et la gestion des missions.",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s26",
+          "text": "Formation et Développement :",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s27",
+          "text": "Formation des Équipes :",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s28",
+          "text": "Des formations spécifiques doivent être mises en place pour les équipes opérationnelles pour s'adapter à l'utilisation de ces systèmes sans équipage.",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s29",
+          "text": "Développement Continu :",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s30",
+          "text": "La continuité du développement et de l'amélioration de ces systèmes est essentielle pour maintenir une avance technologique et répondre aux nouvelles menaces.",
+          "source": "0"
+        },
+        {
+          "sid": "9040211084_s31",
+          "text": "En intégrant ces systèmes de manière cohérente, une stratégie de défense navale moderne et efficace peut être mise en place pour détecter et neutraliser les menaces sous",
+          "source": "0"
+        }
+      ]
+    },
+    {
+      "qid": "2022277591",
+      "question": "Quelles sont les caractéristiques techniques et opérationnelles du drone MALE SIDM français, notamment en termes d’endurance, de capacité d’emport et d’adaptabilité ?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_name": "ObsDrones - Bulletin de veille n°8 - mars-avril 2025.pdf",
+          "page": 11,
+          "metadata": {}
+        },
+        {
+          "rank": 2,
+          "doc_name": "2005_rapport_senat_r05-2151.pdf",
+          "page": 15,
+          "metadata": {}
+        }
+      ],
+      "answer_sentences": [
+        {
+          "sid": "2022277591_s0",
+          "text": "Le drone MALE",
+          "source": "0"
+        },
+        {
+          "sid": "2022277591_s1",
+          "text": "SIDM français",
+          "source": "0"
+        },
+        {
+          "sid": "2022277591_s2",
+          "text": "présente les caractéristiques techniques et opérationnelles suivantes :",
+          "source": "ObsDrones - Bulletin de veille n°8 - mars-avril 2025.pdf"
+        },
+        {
+          "sid": "2022277591_s3",
+          "text": "Il a une autonomie de 24 heures.",
+          "source": "0"
+        },
+        {
+          "sid": "2022277591_s4",
+          "text": "Sa charge utile interne est de 250 kg.",
+          "source": "0"
+        },
+        {
+          "sid": "2022277591_s5",
+          "text": "Il peut emporter une charge utile de 250 kg.",
+          "source": "0"
+        },
+        {
+          "sid": "2022277591_s6",
+          "text": "Son plafond opérationnel est de 25 000 ft (environ 7 500 m).",
+          "source": "ObsDrones - Bulletin de veille n°8 - mars-avril 2025.pdf"
+        },
+        {
+          "sid": "2022277591_s7",
+          "text": "Il possède une envergure de 16 mètres.",
+          "source": "0"
+        },
+        {
+          "sid": "2022277591_s8",
+          "text": "Il peut assurer une permanence sur zone de 24 heures à 1000 km de sa base de déploiement.",
+          "source": "0"
+        },
+        {
+          "sid": "2022277591_s9",
+          "text": "Il est capable de remplir la mission RSTA (Reconnaissance, Surveillance, Target Acquisition) de jour comme de nuit avec les deux charges utiles (Caméra EO/IR/LD et radar SAR/GMTI) embarquables simultanément.",
+          "source": "0"
+        },
+        {
+          "sid": "2022277591_s10",
+          "text": "Il peut contrôler simultanément deux véhicules aériens.",
+          "source": "ObsDrones - Bulletin de veille n°8 - mars-avril 2025.pdf"
+        },
+        {
+          "sid": "2022277591_s11",
+          "text": "Il est équipé de liaisons de données redondantes, y compris l'utilisation de satellites civils.",
+          "source": "0"
+        },
+        {
+          "sid": "2022277591_s12",
+          "text": "Il est muni d'un dispositif d'anti-givrage.",
+          "source": "2005_rapport_senat_r05-2151.pdf"
+        },
+        {
+          "sid": "2022277591_s13",
+          "text": "Il possède des capacités de navigation et de sécurité des vols grâce à des centrales à inertie et IFF (Identification Friend or Foe).",
+          "source": "2005_rapport_senat_r05-2151.pdf"
+        },
+        {
+          "sid": "2022277591_s14",
+          "text": "Il peut atterrir et décoller automatiquement.",
+          "source": "2005_rapport_senat_r05-2151.pdf"
+        }
+      ]
+    },
+    {
+      "qid": "7622136403",
+      "question": "Parmi les deux systèmes de drones Stratobus (Thales Alenia Space) et Zephyr (Airbus Defence & Space), lequel est le plus adapté à une mission de surveillance persistante en haute altitude dans des environnements contestés ? Quels éléments de sa conception le rendent plus avantageux que l'autre pour ce cas d'usage spécifique ?",
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_name": "l15b4320_rapport-information.pdf",
+          "page": 18,
+          "metadata": {}
+        },
+        {
+          "rank": 2,
+          "doc_name": "MADEX 2025 _ Ministère des Armées et des Anciens combattants.pdf",
+          "page": 6,
+          "metadata": {}
+        }
+      ],
+      "answer_sentences": [
+        {
+          "sid": "7622136403_s0",
+          "text": "Parmi les deux systèmes de drones Stratobus (Thales",
+          "source": "l15b4320_rapport-information.pdf"
+        },
+        {
+          "sid": "7622136403_s1",
+          "text": "Alenia Space) et Zephyr (Airbus Defence & Space)",
+          "source": "l15b4320_rapport-information.pdf"
+        },
+        {
+          "sid": "7622136403_s2",
+          "text": ", le Stratobus est le plus adapté à une mission de surveillance persistente en haute altitude dans des environnements contestés.",
+          "source": "l15b4320_rapport-information.pdf"
+        },
+        {
+          "sid": "7622136403_s3",
+          "text": "Le principal avantage du Stratobus réside dans sa conception pour rester stable pendant un an, ce qui est bien plus long que la durée de vol des drones d'observation (quelques heures) ou même des planeurs stratosphériques en développement (vingtaine de jours).",
+          "source": "l15b4320_rapport-information.pdf"
+        },
+        {
+          "sid": "7622136403_s4",
+          "text": "De plus, son altitude de 20 kilomètres le place hors de portée de la plupart des moyens de défense antiaérienne et au-dessus des espaces aériens contrôlés, ce qui lui permet de rester opérationnel sans perturber le trafic aérien.",
+          "source": "l15b4320_rapport-information.pdf"
+        },
+        {
+          "sid": "7622136403_s5",
+          "text": "En revanche, le Zéphyr, bien que capable de voler pendant 26 jours et d'atteindre une altitude de 20 km, est alimenté uniquement par l'énergie solaire et a une durée de vol limitée par le calendrier d'autorisations de vol.",
+          "source": "l15b4320_rapport-information.pdf"
+        },
+        {
+          "sid": "7622136403_s6",
+          "text": "De plus, bien que son signature radar soit très faible, ce n'est pas un facteur qui rendrait le Zéphyr plus adapté à une mission de surveillance persistante dans des environnements contestés.",
+          "source": "0"
+        }
+      ]
+    }
+  ]
+}

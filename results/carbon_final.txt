@@ -1,0 +1,34 @@
+=================================================================
+EvalLLM 2026 — Final Carbon Footprint (CRIL)
+=================================================================
+
+[HARDWARE]
+  Apple M5 MacBook Pro, 32 GB unified memory
+  Power draw (Green Algorithms model): 41.92 W
+  Location: France (51.28 gCO2eq/kWh)
+  PUE: 1.0 (personal computer)
+
+[DURATIONS]
+  Indexing            :   11.7 min
+  Task 1 retrieval    :    8.3 min
+  Task 1 generation   :  970.3 min (16.17 h)
+  Task 2 (run1+run2)  :    6.0 min
+  TOTAL               :  16.60 h
+
+[ENERGY]
+  Indexing            :    8.16 Wh
+  Inference (T1+T2)   :  687.90 Wh
+  TOTAL               :  696.06 Wh (0.6961 kWh)
+
+[CO2eq]
+  Indexing            :   0.419 gCO2eq
+  Inference           :  35.275 gCO2eq
+  TOTAL               :   35.69 gCO2eq
+
+[PER QUERY] (594 successful Task 1 queries)
+  Time                :  98.8 s
+  Energy              :  1.16 Wh
+  CO2eq               : 0.059 gCO2eq
+
+Reference: Lannelongue et al., 2021, Advanced Science
+Calculator: http://calculator.green-algorithms.org/

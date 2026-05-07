@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the EvalLLM 2026 workshop paper (forthcoming)."
+title: "EvalLLM 2026 RAG Challenge — CRIL Submission"
+abstract: >-
+  A frugal, fully open-source pipeline for the EvalLLM 2026 shared task
+  on retrieval-augmented generation over a French defense-domain corpus.
+  Runs end-to-end on a single Apple Silicon MacBook Pro (M5, 32 GB) without
+  any cluster, API, or fine-tuning. Hybrid retrieval (BM25 + BGE-M3) with
+  score-based fusion, generation with Mistral-7B-Instruct-v0.3, sentence-level
+  attribution with mDeBERTa-XNLI.
+authors:
+  - family-names: Toadoum Sari
+    given-names: Sakayo
+    affiliation: "CRIL-CNRS (UMR 8188), Université d'Artois"
+    email: sakayo.toadoumsari@univ-artois.fr
+version: "1.0.0"
+date-released: "2026-05-07"
+license: Apache-2.0
+repository-code: "https://github.com/<your-username>/evalllm2026-cril"
+keywords:
+  - retrieval-augmented generation
+  - RAG
+  - source attribution
+  - French NLP
+  - frugal AI
+  - low-resource inference
+  - Apple Silicon
+  - EvalLLM 2026
+preferred-citation:
+  type: conference-paper
+  title: "Frugal, Open-Source RAG for French Defense-Domain QA on a Single Laptop"
+  authors:
+    - family-names: Toadoum Sari
+      given-names: Sakayo
+      affiliation: "CRIL-CNRS (UMR 8188), Université d'Artois"
+  collection-title: "Proceedings of the EvalLLM 2026 Workshop"
+  year: 2026
+  url: "https://evalllm2026.sciencesconf.org/"
