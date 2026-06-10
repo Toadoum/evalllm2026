@@ -1,28 +1,53 @@
 # EvalLLM 2026 RAG Challenge — CRIL submission
 
 **Team:** CRIL · CRIL-CNRS (UMR 8188), Université d'Artois
-**Author:** Sakayo Toadoum Sari ([sakayo@cril.fr](mailto:sakayo@cril.fr))
+**Author:** Sakayo Toadoum Sari ([sakayo.toadoumsari@univ-artois.fr](mailto:sakayo.toadoumsari@univ-artois.fr))
 **Tasks:** Task 1 (RAG) + Task 2 (sentence-level source attribution)
-**Hardware:** single Apple Silicon MacBook Pro (M5, 32 GB unified memory)
+**Hardware:** single Apple Silicon MacBook Pro (M5, 24 GB unified memory)
 **License:** Apache 2.0
 
 A frugal, fully open-source pipeline for the [EvalLLM 2026](https://evalllm2026.sciencesconf.org/) shared task on retrieval-augmented generation over a French defense-domain corpus (~10 000 PDF pages, drones / military aerospace).
 
+The pipeline runs end-to-end on a single laptop without any cluster, commercial API, or fine-tuning. **It ranked above the challenge mean on all six Task 1 metrics**, within 0.097 point of the best system in the field on Recall@10, for a total carbon footprint of 33.14 g CO₂eq.
+
 ---
 
-## Test-phase results
+## Official challenge results
 
-| Metric | Value |
+### Task 1 — RAG (above mean on 6 of 6 metrics)
+
+| Metric | CRIL | Field mean | Field median | Field best | Gap to best |
+|---|---|---|---|---|---|
+| LLMaaJ        | **0.645** | 0.591 | 0.594 | 0.842 | −0.196 |
+| MRR@10        | **0.560** | 0.458 | 0.500 | 0.736 | −0.176 |
+| **Recall@10** | **0.618** | 0.463 | 0.508 | 0.715 | **−0.097** |
+| Top-1         | **0.447** | 0.379 | 0.393 | 0.641 | −0.194 |
+| nDCG@10       | **0.528** | 0.407 | 0.444 | 0.657 | −0.129 |
+| **QBERT**     | **0.728** | 0.697 | 0.703 | 0.769 | **−0.041** |
+
+### Task 2 — sentence-level source attribution
+
+| Run | P1 | R1 | F1_attr |
+|---|---|---|---|
+| CRIL run 1 (NLI strict) | 0.287 | 0.284 | **0.286** |
+| CRIL run 2 (NLI + continuity) | 0.222 | 0.353 | 0.273 |
+| Field mean | 0.487 | 0.727 | 0.568 |
+| Field median | 0.501 | 0.789 | 0.597 |
+
+The Task 2 gap is concentrated on recall (−0.505 point to median). A post-hoc threshold sweep ([§6 of the paper](docs/REPRODUCIBILITY.md)) reveals a **mechanical 67.6 % attribution ceiling** at any τ ∈ [0.10, 0.70] — suggesting strict NLI entailment is fundamentally limited compared to similarity-based attribution for paraphrased RAG outputs. This is documented openly as one of the paper's findings.
+
+### Operational metrics
+
+| | |
 |---|---|
 | Task 1 queries answered | **595 / 595 (100 %)** |
-| Task 2 sentences attributed | **4 081 sentences across 10 organizer runs**, two strategies submitted |
 | Task 1 inference time | 16 h 18 min on M5 MPS |
 | Indexing time | 11 min 41 s |
-| Total energy | **696 Wh (0.696 kWh)** |
-| Total CO₂eq | **35.69 g** (France grid, 51.28 gCO₂/kWh) |
-| Per-query CO₂eq | 0.059 gCO₂eq |
+| Total energy | **646.2 Wh** |
+| Total CO₂eq | **33.14 g** (France grid, 51.28 gCO₂/kWh) |
+| Per-query CO₂eq | **0.055 g** |
 | Models | All Apache-2.0 / MIT, 100 % open-weights |
-| Hardware | One MacBook Pro M5, no cluster, no API |
+| Hardware | One MacBook Pro M5 (24 GB), no cluster, no API |
 
 Carbon numbers measured with [Green Algorithms v3.0](http://calculator.green-algorithms.org/) (Lannelongue et al., 2021).
 
@@ -64,19 +89,19 @@ Carbon numbers measured with [Green Algorithms v3.0](http://calculator.green-alg
 
 ### Key design decisions, with the empirical evidence behind them
 
-The full justifications and ablations live in [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md), but the headline findings are:
+The full justifications and ablations live in [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md), but the headline findings (also detailed in the paper) are:
 
 1. **No cross-encoder reranker.** The widely-recommended `cross-encoder/ms-marco-MiniLM-L-12-v2` is an English MS-MARCO model and produced near-random rankings on French defense text. On the format-reference query set it pushed gold pages from rank 1 down to rank 13. Removing it instantly recovered them.
 
 2. **Score-based fusion beats RRF here.** Reciprocal Rank Fusion mathematically punishes pages found by only one retriever — exactly the failure mode for queries about rare proper nouns (TEKEVER, Beehive, Switchblade, Altius, MQ-9). Score-based fusion `0.7 · BM25 + 0.3 · BGE-M3` (with min-max normalization per query) preserves strong lexical hits.
 
-3. **BGE-M3 on CPU, not MPS.** macOS unified memory cannot reliably hold both Mistral-7B (~14 GB MPS) and BGE-M3 (~2 GB MPS) for a 16-hour run. Putting BGE-M3 on CPU costs ~150 ms per query but eliminates a class of MPS deadlocks.
+3. **NLI strict has a mechanical ceiling.** Post-hoc threshold sweep across [0.10, 0.70] shows attribution rate plateaus at 67.6 % — well below the field's median recall of 78.9 %. mDeBERTa-XNLI's strict entailment criterion does not handle paraphrased RAG outputs well. **Similarity-based attribution (cosine of embeddings) is the natural next step.**
 
-4. **Streaming JSONL with resume.** Task 1 writes one line per query immediately. Any crash, OOM, or kill is recoverable: re-run the same command and the runner skips already-completed queries. We hit 3 transient MPS OOMs across 595 queries — all recovered without manual intervention.
+4. **BGE-M3 on CPU, not MPS.** macOS unified memory (24 GB) cannot reliably hold both Mistral-7B (~14 GB MPS) and BGE-M3 (~2 GB MPS) for a 16-hour run. Putting BGE-M3 on CPU costs ~150 ms per query but eliminates a class of MPS deadlocks.
 
-5. **NLI for Task 2, not similarity.** `MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7` does proper textual entailment, not cosine similarity. This catches paraphrases of supported claims and rejects similar-sounding hallucinations.
+5. **Streaming JSONL with resume.** Task 1 writes one line per query immediately. Any crash, OOM, or kill is recoverable: re-run the same command and the runner skips already-completed queries. We hit 3 transient MPS OOMs across 595 queries — all recovered without manual intervention.
 
-6. **Two Task 2 runs submitted.** `run1` is strict NLI; `run2` adds short-fragment continuity (sentences <4 words inherit the previous attributed source). Driven by the empirical observation that 14 % of the organizer-provided sentences were spaCy segmentation artefacts ("Voici", "Sahel :", "Altius 600M :") — list-item headers that aren't claims and that NLI correctly marks `[0]`, but that human annotators may attribute to context.
+6. **Two Task 2 runs submitted.** `run1` is strict NLI; `run2` adds short-fragment continuity (sentences <4 words inherit the previous attributed source). Driven by the empirical observation that 14 % of the organizer-provided sentences were spaCy segmentation artefacts ("Voici", "Sahel :", "Altius 600M :"). The official results show `run1` is the better of the two on F1.
 
 ---
 
@@ -101,11 +126,16 @@ evalllm2026-cril/
 ├── scripts/
 │   ├── run_task1_long.py            ← OOM-resilient driver for the 595-query run
 │   ├── run_task2_phase.py           ← 10-input-file Task 2 driver (filename aliases + short-fragment continuity)
+│   ├── threshold_sweep.py           ← post-hoc NLI threshold sweep (reproduces §6.3)
 │   ├── carbon_report.py             ← rolls up timings → green-algorithms.org inputs
 │   └── check_retrieval.py           ← gold-page hit rate against format-reference queries
 ├── docs/
-│   ├── REPRODUCIBILITY.md           ← step-by-step reproduction guide + ablations
-│   └── PAPER_OUTLINE.md             ← scaffold for the EvalLLM 2026 workshop paper
+│   └── REPRODUCIBILITY.md           ← step-by-step reproduction guide + ablations
+├── paper/
+│   ├── cril_evalllm2026.pdf         ← submitted paper (note de participation)
+│   └── cril_evalllm2026.tex         ← LaTeX source
+├── poster/
+│   └── poster_cril.pdf              ← A0 poster presented at the workshop
 ├── results/                         ← actual test-phase outputs (small JSON files)
 │   ├── task1/
 │   │   └── CRIL_tache1_run1.json    ← 595 answered queries
@@ -146,7 +176,7 @@ If you have legitimate access to the data and want a smaller example to validate
 ### 1. Install
 
 ```bash
-git clone https://github.com/<your-org>/evalllm2026-cril.git
+git clone https://github.com/sakayoToadoum/evalllm2026-cril.git
 cd evalllm2026-cril
 python -m venv .venv
 source .venv/bin/activate
@@ -243,7 +273,15 @@ python scripts/run_task2_phase.py \
 
 Each run takes ~3 minutes for 10 input files / 4 081 sentences.
 
-### 7. Carbon footprint
+### 7. Post-hoc threshold sweep (reproduces §6.3 of the paper)
+
+```bash
+python scripts/threshold_sweep.py
+```
+
+Sweeps τ ∈ {0.10, 0.20, …, 0.70} and prints attribution rates. Takes ~21 minutes.
+
+### 8. Carbon footprint
 
 ```bash
 python scripts/carbon_report.py \
@@ -283,7 +321,7 @@ task2:
                                 # below 0.50 → mark [0]
 ```
 
-Sweep these on a small annotated set before each new corpus.
+**Lesson learned from the official results:** these thresholds were calibrated on only 5 format-reference queries and turned out too conservative — official Task 2 recall was 0.284 versus a field median of 0.789. Sweep these on a larger annotated set (a few dozen queries) before each new corpus.
 
 ---
 
@@ -291,24 +329,25 @@ Sweep these on a small annotated set before each new corpus.
 
 Pipeline frugality is not a marketing line — it is a deliberate constraint:
 
-* **One device.** No cluster, no API. The whole pipeline runs on Apple Silicon (M5) MPS with fallback to CPU for ops MPS doesn't support.
+* **One device.** No cluster, no API. The whole pipeline runs on Apple Silicon (M5, 24 GB) MPS with fallback to CPU for ops MPS doesn't support.
 * **Small open-weights models.** Mistral-7B-Instruct-v0.3 (Apache 2.0) for generation, BGE-M3 (MIT) for embeddings, mDeBERTa-XNLI (MIT) for entailment. No 70 B+ models, no GPT-4, no commercial API.
 * **No fine-tuning.** All models are used zero-shot or with prompt engineering only.
 * **Streaming and resumable.** Nothing in this pipeline requires the run to complete in a single shot. We restarted Task 1 several times during the actual test phase without losing any completed queries.
 
-These choices are why the full submission ran on a 32 GB laptop in under 17 hours and emitted ~36 g of CO₂eq. They also have downsides — see the ablations and discussion in [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md).
+These choices are why the full submission ran on a 24 GB laptop in under 17 hours and emitted ~33 g of CO₂eq, while still landing above the challenge mean on every Task 1 metric. They also have downsides — see the ablations and discussion in [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md).
 
 ---
 
 ## Citing this work
 
-If you use this code, please cite our EvalLLM 2026 workshop paper (forthcoming, June 2026):
+If you use this code, please cite our EvalLLM 2026 workshop paper:
 
 ```bibtex
 @inproceedings{toadoumsari2026evalllm,
-  title  = {{Frugal, Open-Source RAG for French Defense-Domain QA on a Single Laptop}},
+  title  = {{RAG frugal et entièrement libre pour le domaine défense en français :
+            une soumission au challenge EvalLLM 2026 sur un seul ordinateur portable}},
   author = {Sakayo Toadoum Sari},
-  booktitle = {Proceedings of the EvalLLM 2026 Workshop},
+  booktitle = {Actes de l'atelier EvalLLM 2026 (CORIA-TALN-RJC 2026)},
   year   = {2026},
   url    = {https://evalllm2026.sciencesconf.org/}
 }
@@ -330,5 +369,5 @@ This repository is published in the spirit of the EvalLLM 2026 open-source bonus
 ## Acknowledgments
 
 * CRIL-CNRS (UMR 8188), Université d'Artois — supervisors Lakhdar Saïs, Saïd Jabbour, Fabien Delorme.
-* The EvalLLM 2026 organizers (Vincent Claveau et al.) for designing a challenge that genuinely rewards reproducibility and frugality.
+* The EvalLLM 2026 organizers (Vincent Claveau et al.) for designing a challenge that genuinely rewards reproducibility and frugality, and for releasing anonymized field-level results that made the analysis in §6 of the paper possible.
 * The open-weights ML community: Mistral AI, BAAI, Moritz Laurer, the bm25s and FAISS teams.
