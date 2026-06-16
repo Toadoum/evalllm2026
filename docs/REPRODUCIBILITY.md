@@ -12,7 +12,7 @@ This document is a complete record of the configuration, runtime measurements, a
 |---|---|
 | Model | Apple MacBook Pro |
 | SoC | Apple M5, 10-core CPU + 10-core GPU |
-| Memory | 32 GB unified |
+| Memory | 24 GB unified |
 | OS | macOS 15.x |
 | Power | AC throughout the run; battery used only for transit |
 
