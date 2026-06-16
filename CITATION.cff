@@ -12,11 +12,11 @@ authors:
   - family-names: Toadoum Sari
     given-names: Sakayo
     affiliation: "CRIL-CNRS (UMR 8188), Université d'Artois"
-    email: sakayo.toadoumsari@univ-artois.fr
+    email: sakayo@cril.fr
 version: "1.0.0"
 date-released: "2026-05-07"
 license: Apache-2.0
-repository-code: "https://github.com/<your-username>/evalllm2026-cril"
+repository-code: "https://github.com/Toadoum/evalllm2026"
 keywords:
   - retrieval-augmented generation
   - RAG
