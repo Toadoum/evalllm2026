@@ -1,7 +1,7 @@
 # EvalLLM 2026 RAG Challenge — CRIL submission
 
 **Team:** CRIL · CRIL-CNRS (UMR 8188), Université d'Artois
-**Author:** Sakayo Toadoum Sari ([sakayo.toadoumsari@univ-artois.fr](mailto:sakayo.toadoumsari@univ-artois.fr))
+**Author:** Sakayo Toadoum Sari ([sakayo@cril.fr](mailto:sakayo@cril.fr))
 **Tasks:** Task 1 (RAG) + Task 2 (sentence-level source attribution)
 **Hardware:** single Apple Silicon MacBook Pro (M5, 24 GB unified memory)
 **License:** Apache 2.0
