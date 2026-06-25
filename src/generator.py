@@ -12,7 +12,7 @@ Cite-as-you-go prompting:
     a strong head start: it just has to validate / correct existing markers
     rather than place them from scratch.
 
-Author: Sakayo Toadoum Sari (CRIL-PlotWeaver)
+Author: Sakayo Toadoum Sari (CRIL)
 """
 
 from __future__ import annotations

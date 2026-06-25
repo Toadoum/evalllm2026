@@ -9,7 +9,7 @@ images that pdfplumber stumbles on).
 Caches per-PDF parse results keyed by file MD5, so re-indexing only re-reads
 PDFs that actually changed.
 
-Author: Sakayo Toadoum Sari (CRIL-PlotWeaver)
+Author: Sakayo Toadoum Sari (CRIL)
 """
 
 from __future__ import annotations

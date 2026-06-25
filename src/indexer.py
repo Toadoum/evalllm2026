@@ -1,5 +1,5 @@
 """
-EvalLLM 2026 RAG Challenge — Indexer (Mac-only build, v4.5 hotfix)
+EvalLLM 2026 RAG Challenge — Indexer
 
 v4.5 changes vs v4.4:
 - Honors `retrieval.dense.device` from config (default: keep on MPS)

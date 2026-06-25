@@ -37,7 +37,7 @@ French queries and it produced near-random rankings. The model has no
 French training. A French-aware reranker (CamemBERT-mmarcoFR) is
 supported via config but OFF by default.
 
-Author: Sakayo Toadoum Sari (CRIL-PlotWeaver)
+Author: Sakayo Toadoum Sari (CRIL)
 """
 
 from __future__ import annotations

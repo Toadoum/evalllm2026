@@ -1,6 +1,6 @@
 """
 EvalLLM 2026 RAG Challenge — Utilities (Mac-only build)
-Author: Sakayo Toadoum Sari (CRIL-PlotWeaver)
+Author: Sakayo Toadoum Sari (CRIL)
 """
 
 from __future__ import annotations

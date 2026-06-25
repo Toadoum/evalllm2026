@@ -27,7 +27,7 @@ Why NLI and not similarity?
     sentence). Default model is mDeBERTa-v3-base XNLI (multilingual, 280M
     params, runs in ~1.2 GB on MPS).
 
-Author: Sakayo Toadoum Sari (CRIL-PlotWeaver)
+Author: Sakayo Toadoum Sari (CRIL)
 """
 
 from __future__ import annotations
