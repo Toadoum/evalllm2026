@@ -425,5 +425,5 @@ All four ML models used (BGE-M3, Mistral-7B-Instruct-v0.3, mDeBERTa-XNLI, plus t
 
 ## 9. Contact
 
-Sakayo Toadoum Sari — `sakayo.toadoumsari@univ-artois.fr`
+Sakayo Toadoum Sari — `sakayo@cril.fr`
 CRIL-CNRS (UMR 8188), Université d'Artois, France.
